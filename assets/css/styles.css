@@ -16,12 +16,6 @@
   font-weight: 100 900;
   font-display: swap;
 }
-@font-face {
-  font-family: "Space Grotesk";
-  src: url("../fonts/space-grotesk-latin.woff2") format("woff2");
-  font-weight: 400 700;
-  font-display: swap;
-}
 :root {
   color-scheme: only light;
   --page: #fff;
@@ -82,7 +76,7 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .masthead { position: relative; z-index: 2; border-bottom: 1px solid var(--line); background: var(--page); }
 .masthead-inner, #primary-nav, .footer-main, .footer-legal { display: flex; align-items: center; }
 .masthead-inner { justify-content: space-between; gap: 1rem; min-height: 5rem; }
-.wordmark { display: inline-flex; align-items: center; gap: .75rem; font: 640 1.7rem/1 "Space Grotesk", var(--body); letter-spacing: -.018em; text-decoration: none; color: var(--graphite); }
+.wordmark { display: inline-flex; align-items: center; gap: .65rem; font: 600 1.75rem/1 var(--heading); letter-spacing: .045em; text-transform: uppercase; text-decoration: none; color: var(--graphite); }
 .wordmark:hover { color: var(--graphite); }
 .wordmark img { width: 2.75rem; height: 2.75rem; }
 #primary-nav { gap: clamp(1rem, 2.5vw, 2.5rem); }

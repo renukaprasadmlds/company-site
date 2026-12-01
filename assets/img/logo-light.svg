@@ -48,6 +48,14 @@
          offset="0"
          id="stop2" />
     </linearGradient>
+    <linearGradient id="satin-silver" x1="35%" y1="0%" x2="65%" y2="100%">
+      <stop offset="0%" stop-color="#8c969d"/>
+      <stop offset="19%" stop-color="#dce1e4"/>
+      <stop offset="36%" stop-color="#a7b0b6"/>
+      <stop offset="53%" stop-color="#87929a"/>
+      <stop offset="77%" stop-color="#ced5da"/>
+      <stop offset="100%" stop-color="#929ca3"/>
+    </linearGradient>
   </defs>
   <g
      id="layer1"
@@ -65,7 +73,7 @@
          y="37.795277" />
       <path
          id="rect1-7-4-9"
-         style="fill:#888888;fill-opacity:1;stroke-width:0.571439"
+         style="fill:url(#satin-silver);fill-opacity:1;stroke-width:0.571439"
          d="m 326.36859,91.224055 -24.20593,57.958265 h 16.47019 a 16.528586,16.54029 0 0 1 15.2501,22.91807 L 298.5072,256.8061 h -42.23715 l -45.64221,109.29271 h 17.43341 a 37.275273,37.302138 0 0 0 34.39154,-22.91808 l 36.06741,-86.36168 h 6.01796 a 60.581385,56.524909 0 0 0 56.44664,-36.00234 l 39.08766,-93.59029 a 28.307878,26.412409 0 0 0 -26.3762,-36.002365 z" />
       <path
          id="rect1-7-4-9-1"

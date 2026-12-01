@@ -14,7 +14,7 @@ Open [the local preview](http://127.0.0.1:4173/). The site uses plain HTML, CSS,
 
 ## Visual identity
 
-The site uses a single light theme. The boxed Dhiphos logo anchors white surfaces and the original unboxed mark sits on the graphite footer. Muted steel blue sets apart actions, links, and focus indicators. Headlines use the locally hosted Barlow Semi Condensed SemiBold, body copy uses Geist, technical labels use Geist Mono, and the mixed-case Dhiphos wordmark uses Space Grotesk. Barlow’s distribution license is included in `assets/fonts/barlow-OFL.txt`.
+The site uses a single light theme. The Dhiphos symbol pairs a white stroke with a satin-silver stroke. It sits in a graphite square in the header and appears unboxed on the graphite footer. The wordmark uses spaced Barlow Semi Condensed capitals. In running text, the name is written Dhiphos. Headlines use Barlow Semi Condensed, body copy uses Geist, and technical labels use Geist Mono. Muted steel blue sets apart actions, links, and focus indicators. Barlow’s distribution license is included in `assets/fonts/barlow-OFL.txt`.
 
 ## Site structure
 
