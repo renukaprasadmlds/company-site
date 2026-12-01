@@ -1,14 +1,103 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta http-equiv="refresh" content="0; url=index.html#migration" />
-  <link rel="canonical" href="https://dhiphos.com/#migration" />
-  <title>Migration — Dhiphos</title>
-  <meta name="robots" content="noindex,follow" />
-  <script>location.replace("index.html#migration");</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Manufacturing systems and SAP migration | Dhiphos</title>
+  <meta name="description" content="Choose a migration path from SAP ME and MII, prove it on one line, and connect execution systems to the shop floor.">
+  <meta name="theme-color" content="#171b19">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="canonical" href="https://dhiphos.com/sap-dm-migration.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dhiphos">
+  <meta property="og:title" content="Manufacturing systems and SAP migration | Dhiphos">
+  <meta property="og:description" content="Choose a migration path from SAP ME and MII, prove it on one line, and connect execution systems to the shop floor.">
+  <meta property="og:url" content="https://dhiphos.com/sap-dm-migration.html">
+  <meta property="og:image" content="https://dhiphos.com/assets/img/assembly-line.webp">
+  <meta property="og:image:alt" content="Industrial robot at an automotive assembly cell">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="assets/fonts/geist-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script src="assets/js/analytics.js"></script>
+  <script src="assets/js/consent.js" defer></script>
+  <script src="assets/js/script.js" defer></script>
 </head>
-<body>
-  <p><a href="index.html#migration">Continue to Migration on the Dhiphos home page</a>.</p>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="wordmark" href="index.html" aria-label="Dhiphos home"><img src="assets/img/logo-dark.svg" alt="" width="34" height="34"><span>Dhiphos</span></a>
+      <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <a href="sap-dm-migration.html" aria-current="page">Manufacturing systems</a>
+        <a href="ai-adoption.html">AI adoption</a>
+        <a href="work.html">Selected work</a>
+        <a href="contact.html" class="nav-contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="page-intro"><div class="frame">
+      <p class="eyebrow">Manufacturing systems</p>
+      <h1>Modernize SAP. Keep the line running.</h1>
+      <p class="intro-copy">Move from SAP ME and MII at a pace your plant can support. We map standard operations, custom applications, and machine interfaces before you commit to a target.</p>
+      <a class="button amber" href="contact.html?interest=manufacturing">Discuss your production systems</a>
+    </div></header>
+    <section class="frame section-space" id="migration">
+      <p class="eyebrow">Migration paths</p><h2>What does your plant run today?</h2>
+      <p class="section-intro">SAP lists 2027 as the end of mainstream maintenance for ME and MII 15.5, with extended maintenance through 2030. Your mix of standard and custom workflows determines the path forward. <a href="https://community.sap.com/t5/enterprise-architecture-knowledge-base/solution-options-for-manufacturing-engineering/ta-p/13642091">SAP’s maintenance guidance</a></p>
+      <div class="three-grid">
+        <article><p class="kicker">Mostly standard</p><h3>SAP Digital Manufacturing</h3><p>Map orders, routing, quality checks, and operator guidance to standard DM capabilities. Identify the gaps that need an extension.</p></article>
+        <article><p class="kicker">Heavily customized</p><h3>SAP BTP</h3><p>Rebuild the custom interfaces and business logic your plant depends on using BTP applications, services, and integrations.</p></article>
+        <article><p class="kicker">Mixed landscape</p><h3>DM and BTP together</h3><p>Run standard execution in DM and retain specialized workflows as BTP extensions. Plan which legacy components retire at each stage.</p></article>
+      </div>
+    </section>
+    <section class="practice-section" id="engage"><div class="frame section-space">
+      <p class="eyebrow">Delivery approach</p><h2>Prove the change on one line.</h2>
+      <p class="section-intro">Start with a fit-gap assessment. Pilot connectivity, production data, and operator workflows on a single line or cell while the existing system stays live. Expand when the pilot meets the plant’s acceptance criteria.</p>
+      <figure class="diagram"><div class="diagram-scroll" role="region" aria-label="SAP migration with phased coexistence" tabindex="0">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/diagrams/migration-coexistence-dark.svg">
+          <img src="assets/img/diagrams/migration-coexistence.svg" width="640" height="220" loading="lazy" alt="S/4HANA connects to SAP Digital Manufacturing, the edge layer, and machines. Legacy MII and ME continue alongside the new environment during the pilot."></picture>
+      </div><figcaption>SAP migration with phased coexistence</figcaption></figure>
+    </div></section>
+    <section class="frame section-space" id="layers"><p class="eyebrow">Plant architecture</p><h2>From the production order to the machine.</h2>
+      <article class="detail-row">
+        <div><p class="kicker">Execution</p><h3>MES and MOM</h3></div>
+        <div><p>Configure manufacturing execution and operations management around the people running the line, including SAP DM and Production Engineering and Operations.</p></div>
+      </article>
+      <article class="detail-row">
+        <div><p class="kicker">Integration</p><h3>Enterprise to shop floor</h3></div>
+        <div><p>Connect SAP S/4HANA, execution systems, and custom applications so that orders and production updates reach the systems that need them.</p></div>
+      </article>
+      <article class="detail-row">
+        <div><p class="kicker">Connectivity</p><h3>IIoT and edge</h3></div>
+        <div><p>Integrate equipment using protocols such as OPC UA and MQTT. Process telemetry near the machines and make it available to plant applications.</p></div>
+      </article>
+    </section>
+    <section class="contact-band" id="contact"><div class="frame band-inner">
+      <div><h2>Which line would you pilot?</h2><p>Bring your current SAP setup and one workflow your team needs to protect.</p></div>
+      <a class="button amber" href="contact.html?interest=manufacturing">Discuss a systems project</a>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <div class="footer-main">
+        <a class="wordmark" href="index.html" aria-label="Dhiphos home"><img src="assets/img/logo-dark.svg" alt="" width="34" height="34"><span>Dhiphos</span></a>
+        <a href="mailto:info@dhiphos.com">info@dhiphos.com</a>
+        <a href="https://www.linkedin.com/company/dhiphos">LinkedIn</a>
+      </div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> Dhiphos Private Limited · Bengaluru, India</span>
+        <a href="privacy.html">Privacy</a>
+        <a href="privacy.html#h-collect" data-consent-open>Cookie preferences</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
