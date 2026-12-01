@@ -18,8 +18,8 @@
   <meta property="og:title" content="Manufacturing systems and SAP migration | Dhiphos">
   <meta property="og:description" content="Choose a migration path from SAP ME and MII, prove it on one line, and connect execution systems to the shop floor.">
   <meta property="og:url" content="https://dhiphos.com/sap-dm-migration.html">
-  <meta property="og:image" content="https://dhiphos.com/assets/img/assembly-line.webp">
-  <meta property="og:image:alt" content="Industrial robot at an automotive assembly cell">
+  <meta property="og:image" content="https://dhiphos.com/assets/img/pilot-workstation.webp">
+  <meta property="og:image:alt" content="An operator checks the control panel beside a guarded machine cell">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preload" href="assets/fonts/geist-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -44,9 +44,9 @@
     </div>
   </header>
   <main id="main" tabindex="-1">
-    <header class="page-intro"><div class="frame intro-grid">
+    <header class="page-intro"><div class="frame split-layout">
       <div><p class="eyebrow">Manufacturing systems</p><h1>Plan the move from SAP ME and MII.</h1>
-        <p class="intro-copy">Start with what the line needs to keep doing. We map production orders, operator tasks, and machine interfaces before choosing a target or a cutover date.</p>
+        <p class="intro-copy">Start with the work your line must keep running. We map production orders, operator tasks, and machine interfaces before choosing a target or a cutover date.</p>
         <a class="button primary" href="contact.html?interest=manufacturing">Discuss your SAP landscape</a></div>
       <aside class="technical-note"><h2>Maintenance window</h2>
         <dl><div><dt>15.5</dt><dd>Final release of SAP ME and MII</dd></div>
@@ -64,18 +64,19 @@
         <article><p class="kicker">Mixed landscape</p><h3>Combine DM and BTP</h3><p>Use DM for standard execution and BTP extensions for specialist workflows. Agree which legacy components can retire after each rollout.</p></article>
       </div>
     </section>
-    <section class="practice-section" id="engage"><div class="frame pilot-layout section-space">
-      <div><p class="eyebrow">Pilot and rollout</p><h2>Test one line before extending the rollout.</h2>
-      <p class="section-intro">Keep the existing system available while one line or cell trials the new workflow. Operators check instructions and order status. Engineers check connectivity and data. The plant uses those results to decide when to expand.</p></div>
-      <figure class="diagram"><div class="diagram-scroll" role="region" aria-label="Pilot architecture diagram" tabindex="0">
-        <img src="assets/img/diagrams/migration-coexistence.svg" width="640" height="220" loading="lazy" alt="S/4HANA connects to Digital Manufacturing, the edge layer, and machines. Legacy ME and MII run alongside the pilot.">
+    <section class="practice-section" id="engage"><div class="frame split-layout section-space">
+      <div><p class="eyebrow">Pilot and rollout</p><h2>Prove the change on one line.</h2>
+        <p class="section-intro">Choose a representative order and agree with the line team on what a successful run must show. Keep the existing ME or MII workflow available during the pilot.</p>
+        <ol class="pilot-steps">
+          <li><strong>Release an order.</strong> Trace it from SAP S/4HANA into SAP Digital Manufacturing. Check the routing and instructions against the job the operator expects.</li>
+          <li><strong>Run one cell.</strong> Have an operator follow the instructions. Check that the edge connection reports the machine’s state at the right step.</li>
+          <li><strong>Reconcile the records.</strong> Compare quantities, quality results, and the confirmation returned to SAP. Review discrepancies with the line team before choosing the next cell.</li>
+        </ol>
       </div>
-        <ol class="diagram-steps" aria-label="Pilot architecture, from planning to the line">
-          <li><strong>Enterprise planning</strong><span>SAP S/4HANA</span></li>
-          <li><strong>Manufacturing execution</strong><span>SAP DM on BTP, alongside legacy ME and MII during the pilot</span></li>
-          <li><strong>Edge integration</strong><span>Equipment signals via OPC UA</span></li>
-          <li><strong>Production line</strong><span>Machines and work cells</span></li>
-        </ol><figcaption>Example architecture for phased migration</figcaption></figure>
+      <figure class="site-photo">
+        <img src="assets/img/pilot-workstation.webp" srcset="assets/img/pilot-workstation-small.webp 640w, assets/img/pilot-workstation.webp 1200w" sizes="(max-width: 48rem) 92vw, (max-width: 94rem) 44vw, 42rem" width="1200" height="900" alt="An operator checks the control panel beside a guarded machine cell" loading="lazy">
+        <figcaption>Cell-side operator station <span>Illustrative scene</span></figcaption>
+      </figure>
     </div></section>
     <section class="frame section-space" id="layers"><p class="eyebrow">Plant architecture</p><h2>Connect the order, the operator, and the machine.</h2>
       <article class="detail-row"><div><p class="kicker">Execution</p><h3>MES and MOM</h3></div>

@@ -14,7 +14,7 @@ Open [the local preview](http://127.0.0.1:4173/). The site uses plain HTML, CSS,
 
 ## Visual identity
 
-The site uses a single light theme. The boxed Dhiphos logo anchors white surfaces and the original unboxed mark sits on the graphite footer. Forge amber is reserved for actions, focus indicators, and flow paths. Headlines use the locally hosted Barlow Semi Condensed SemiBold, body copy uses Geist, technical labels use Geist Mono, and the wordmark uses Space Grotesk. Barlow’s distribution license is included in `assets/fonts/barlow-OFL.txt`.
+The site uses a single light theme. The boxed Dhiphos logo anchors white surfaces and the original unboxed mark sits on the graphite footer. Muted steel blue sets apart actions, links, and focus indicators. Headlines use the locally hosted Barlow Semi Condensed SemiBold, body copy uses Geist, technical labels use Geist Mono, and the mixed-case Dhiphos wordmark uses Space Grotesk. Barlow’s distribution license is included in `assets/fonts/barlow-OFL.txt`.
 
 ## Site structure
 
@@ -26,6 +26,6 @@ The contact form reads the optional `interest` query parameter and prepares a lo
 
 GitHub Pages serves the repository root at [dhiphos.com](https://dhiphos.com/). The publishing branch at the time of this redesign is `cursor/dhiphos-discovery-spec-2a80` in [company-site](https://github.com/renukaprasadmlds/company-site). The custom domain and static hosting configuration live in `CNAME` and `.nojekyll`.
 
-The assembly cell and machined impeller are generated editorial illustrations. The work-instruction walkthrough uses an illustrative document and revision.
+Each page uses locally hosted, AI-generated editorial imagery. The industrial scenes illustrate activities and settings. The case studies describe the studio’s work independently of the images. The work-instruction walkthrough uses an illustrative document and revision.
 
 Copyright © Dhiphos. All rights reserved.
