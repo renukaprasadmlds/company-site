@@ -12,6 +12,10 @@ python -m http.server 4173 --bind 127.0.0.1
 
 Open [the local preview](http://127.0.0.1:4173/). The site uses plain HTML, CSS, and browser JavaScript. Fonts and editorial images are served from this repository.
 
+## Visual identity
+
+The site uses a single light theme. The boxed Dhiphos logo anchors white surfaces and the original unboxed mark sits on the graphite footer. Forge amber is reserved for actions, focus indicators, and flow paths. Headlines use the locally hosted Barlow Semi Condensed SemiBold, body copy uses Geist, technical labels use Geist Mono, and the wordmark uses Space Grotesk. Barlow’s distribution license is included in `assets/fonts/barlow-OFL.txt`.
+
 ## Site structure
 
 The homepage introduces the two practices and the aerospace project. The dedicated pages are `sap-dm-migration.html`, `ai-adoption.html`, `work.html`, and `contact.html`. Shared navigation and footer markup is present in each HTML file so navigation also works without JavaScript.
