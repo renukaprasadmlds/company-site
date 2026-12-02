@@ -54,7 +54,7 @@ h1, h2, h3 { font-family: var(--heading); font-weight: 600; letter-spacing: -.02
 h1 { font-size: clamp(3.1rem, 5.7vw, 5.95rem); max-width: 18ch; }
 h2 { font-size: clamp(2.15rem, 3.5vw, 3.7rem); max-width: 27ch; }
 h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
-.eyebrow, .kicker, figcaption, .updated, .project-facts dt, .instruction-sheet dt {
+.eyebrow, .kicker, .updated, .project-facts dt, .instruction-sheet dt {
   font-family: var(--mono); font-size: .875rem; font-weight: 500; line-height: 1.5;
 }
 .eyebrow { display: flex; align-items: center; gap: .7rem; margin-bottom: 1.15rem; color: var(--muted); }
@@ -93,7 +93,6 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.7rem; }
 .site-photo { min-width: 0; }
 .site-photo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
-.site-photo figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem .75rem; color: var(--muted); font-size: .78rem; margin-top: .7rem; padding-top: .55rem; border-top: 1px solid var(--line); }
 .feature-section, .practice-section, .page-intro { background: var(--panel); border-block: 1px solid var(--line); }
 .feature-copy > p:not(.eyebrow) { margin: 1rem 0; color: var(--muted); max-width: 52ch; font-size: clamp(1.035rem, 1.26vw, 1.16rem); }
 .practice-grid, .three-grid, .project-facts { display: grid; gap: clamp(1.2rem, 3vw, 3rem); margin-top: 2.2rem; }
