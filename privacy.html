@@ -1,366 +1,92 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) — Consent Mode v2.
-       See index.html for the full rationale. Default-denied for
-       analytics + ad signals; assets/js/consent.js asks the
-       visitor and updates the consent state. -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHVMTXCPLV"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    gtag('consent', 'default', {
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied',
-      analytics_storage: 'denied',
-      functionality_storage: 'granted',
-      security_storage: 'granted',
-      wait_for_update: 500
-    });
+  <title>Privacy | Dhiphos</title>
+  <meta name="description" content="How Dhiphos handles website analytics, consent choices, and email inquiries.">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=polished-silver">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png?v=polished-silver">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=polished-silver">
+  <link rel="manifest" href="manifest.webmanifest?v=polished-silver">
+  <link rel="canonical" href="https://dhiphos.com/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dhiphos">
+  <meta property="og:title" content="Privacy | Dhiphos">
+  <meta property="og:description" content="How Dhiphos handles website analytics, consent choices, and email inquiries.">
+  <meta property="og:url" content="https://dhiphos.com/privacy.html">
+  <meta property="og:image" content="https://dhiphos.com/assets/img/records-archive.webp">
+  <meta property="og:image:alt" content="Closed plan drawers in an engineering archive">
+  <meta name="twitter:card" content="summary_large_image">
 
-    gtag('js', new Date());
-    gtag('config', 'G-GHVMTXCPLV');
-  </script>
+  <link rel="preload" href="assets/fonts/geist-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script src="assets/js/analytics.js"></script>
   <script src="assets/js/consent.js" defer></script>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dhiphos — Privacy</title>
-  <meta name="description" content="Privacy notice for dhiphos.com — what we collect, our use of Google Analytics, and how to reach us." />
-  <!-- Mobile browser chrome tint. Paired so Android Chrome / iOS Safari
-       URL bar matches the page background in either system theme. -->
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)" />
-
-  <!-- Favicons. SVG is the primary icon — it scales crisply for any
-       size, including Google's 48×48 minimum for search results.
-       PNG fallbacks cover legacy browsers, Googlebot when SVG isn't
-       picked up, and the iOS home-screen shortcut. The manifest
-       link activates assets referenced in manifest.webmanifest for
-       installable / PWA contexts. -->
-  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png" />
-  <link rel="manifest" href="/manifest.webmanifest" />
-
-  <meta name="robots" content="index,follow" />
-  <link rel="canonical" href="https://dhiphos.com/privacy.html" />
-
-  <!-- Structural Open Graph + Twitter card meta. Page-specific
-       og:title / og:description live in a follow-up edit; these are
-       the cross-page constants every Dhiphos page should carry. -->
-  <meta property="og:title" content="Dhiphos — Privacy" />
-  <meta property="og:description" content="How dhiphos.com handles the small amount of information we receive from visitors and inquiries, including our use of Google Analytics." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://dhiphos.com/privacy.html" />
-  <meta property="og:site_name" content="Dhiphos" />
-  <!-- Same brand card as the home page — it's the Dhiphos identity, not a
-       page-specific illustration, so reusing it across the site is the
-       right call and keeps shared links visually consistent. -->
-  <meta property="og:image" content="https://dhiphos.com/assets/img/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Dhiphos — Industrial software for modern manufacturing" />
-  <meta name="twitter:card" content="summary_large_image" />
-
-  <!-- Schema.org Organization data. Helps Google build the brand
-       Knowledge Panel / sidebar / AI Overview entry. JSON-LD is the
-       format Google explicitly recommends. Same payload as on the
-       home page — Organization-on-every-page is the recommended
-       pattern for small sites. -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Dhiphos",
-    "legalName": "Dhiphos Private Limited",
-    "url": "https://dhiphos.com/",
-    "email": "info@dhiphos.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Bengaluru",
-      "addressCountry": "IN"
-    },
-    "sameAs": ["https://www.linkedin.com/company/dhiphos"],
-    "description": "Industrial software for modern manufacturing — MES/MOM, IIoT edge, digital twins, physical AI. Strictly software, hardware-agnostic."
-  }
-  </script>
-
-  <!-- Preload body fonts (Geist + Geist Mono) — see comment in index.html. -->
-  <link rel="preload" href="assets/fonts/geist-sans.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin />
-
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/script.js" defer></script>
 </head>
 <body id="top">
-
   <a class="skip-link" href="#main">Skip to main content</a>
-
-  <header class="topnav" aria-label="Primary">
-    <a class="topnav-brand" href="index.html" aria-label="Dhiphos home">
-      <span class="topnav-logo-slot" aria-hidden="true">
-        <img class="topnav-logo topnav-logo-light"
-             src="assets/img/logo-light.svg"
-             alt="" width="33" height="33" />
-        <img class="topnav-logo topnav-logo-dark"
-             src="assets/img/logo-dark.svg"
-             alt="" width="24" height="24" />
-      </span>
-      <span class="topnav-wordmark">Dhiphos</span>
-    </a>
-    <nav class="topnav-nav" aria-label="Section navigation">
-      <a href="index.html#offerings">offerings</a>
-      <a href="index.html#services">services</a>
-      <a href="index.html#team">team</a>
-      <a href="index.html#contact">contact</a>
-    </nav>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="wordmark" href="index.html" aria-label="Dhiphos home"><img src="assets/img/logo-light.svg?v=polished-silver" alt="" width="44" height="44"><span>Dhiphos</span></a>
+      <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <a href="sap-dm-migration.html">Manufacturing systems</a>
+        <a href="ai-adoption.html">AI adoption</a>
+        <a href="work.html">Selected work</a>
+        <a href="contact.html" class="nav-contact">Contact us</a>
+      </nav>
+    </div>
   </header>
-
-  <main class="wrap" id="main">
-
-    <p class="back-link">
-      <a class="btn-link" href="index.html">&larr; Back to home</a>
-    </p>
-
-    <section class="hero" aria-labelledby="hero-h1">
-      <h1 id="hero-h1" class="tagline">Privacy</h1>
-      <p class="lede">
-        How dhiphos.com handles the small amount of information we receive
-        from visitors and inquiries.
-      </p>
-      <p class="muted small">
-        Last updated: 29 May 2026
-      </p>
+  <main id="main" tabindex="-1" class="privacy-copy">
+    <header class="privacy-intro"><div><p class="eyebrow">Dhiphos Private Limited</p><h1 id="hero-h1">Privacy notice</h1>
+      <p class="intro-copy">How we handle visits to dhiphos.com and messages sent to our team.</p>
+      <p class="updated">Updated 1 December 2026</p></div>
+      <img class="archive-photo" src="assets/img/records-archive.webp" width="640" height="480" alt="">
+    </header>
+    <section class="block" aria-labelledby="h-summary"><h2 id="h-summary">At a glance</h2>
+      <p>The website prepares project inquiries in your email app. You decide whether to send them. On our production site, Google Analytics helps us understand which pages visitors use. You can choose whether to allow analytics cookies.</p></section>
+    <section class="block" aria-labelledby="h-who"><h2 id="h-who">Who operates this site</h2>
+      <p>Dhiphos Private Limited is registered in Bengaluru, India. You can reach us at <a href="mailto:info@dhiphos.com">info@dhiphos.com</a>.</p></section>
+    <section class="block" aria-labelledby="h-collect"><h2 id="h-collect">Information and choices</h2>
+      <div class="entry"><h3>Project inquiries</h3><p>The contact form prepares an email draft using your name, company, work email, and area of interest. It includes your current systems and project details if you supply them. You can review and edit the draft in your email app before sending it to Dhiphos.</p></div>
+      <div class="entry"><h3>Email retention</h3><p>We keep inquiry emails for up to 24 months. An active engagement or a legal obligation may require a longer retention period.</p></div>
+      <div class="entry"><h3>Analytics and cookies</h3><p>Google Analytics 4 helps us measure page views, referring sites, and device types. The site loads Google’s tag with analytics storage denied by default. Google can receive cookieless measurements in that state. Accepting analytics allows Google to use cookies such as <code>_ga</code> to distinguish visits. Advertising storage and personalization stay disabled. <a href="https://developers.google.com/tag-platform/security/concepts/consent-mode">Google’s consent mode documentation</a>.</p></div>
+      <div class="entry"><h3>Your browser preference</h3><p>We remember your choice in your browser’s local storage for up to 365 days. If there is no saved choice and your browser sends Global Privacy Control or Do Not Track, the site treats it as a decline. You can change your decision using <a href="#h-collect" data-consent-open>Cookie preferences</a>.</p></div>
     </section>
-
-    <section class="block" aria-labelledby="h-summary">
-      <h2 id="h-summary" class="section"><span class="caret" aria-hidden="true"></span>summary</h2>
-      <p>
-        This site uses Google Analytics (GA4) to understand how visitors
-        find and move through our pages. Analytics is loaded with all
-        cookies <strong>blocked by default</strong>; we ask for your
-        consent via a banner on first visit and only set Analytics
-        cookies if you accept. We do not run advertising pixels,
-        session-replay tools, or other third-party trackers, and we
-        do not sell or share your data for marketing. Beyond analytics,
-        the only personal data we receive is the email you choose to
-        send us.
-      </p>
-    </section>
-
-    <section class="block" aria-labelledby="h-who">
-      <h2 id="h-who" class="section"><span class="caret" aria-hidden="true"></span>who we are</h2>
-      <p>
-        This website is operated by <strong>Dhiphos Private Limited</strong>,
-        a company registered in Bengaluru, India.
-      </p>
-    </section>
-
-    <section class="block" aria-labelledby="h-collect">
-      <h2 id="h-collect" class="section"><span class="caret" aria-hidden="true"></span>what we collect</h2>
-
-      <div class="entry">
-        <h3 class="entry-title">contact-form</h3>
-        <p>
-          The home-page contact form does not transmit data to our servers.
-          It opens your mail client with a draft addressed to
-          <code>info@dhiphos.com</code>; only sending that draft transmits
-          anything.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3 class="entry-title">direct-email</h3>
-        <p>
-          When you email us, we receive your email address and whatever you
-          choose to include in the message body. We retain inquiry email
-          for up to 24 months, after which it is deleted unless an active
-          engagement exists or law requires longer retention.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3 class="entry-title">server-logs</h3>
-        <p>
-          Our static-site host produces standard web-server logs (timestamp,
-          IP address, user-agent, requested URL). These are kept briefly for
-          security and abuse prevention. They are not joined to any other
-          data set and are not used for advertising or profiling.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3 class="entry-title">analytics</h3>
-        <p>
-          We use <strong>Google Analytics 4</strong> (property
-          <code>G-GHVMTXCPLV</code>) to measure aggregate traffic
-          &mdash; pages viewed, referrers, approximate region, device
-          and browser type, and similar usage signals. We deploy GA
-          via <strong>Google Consent Mode v2</strong> with all storage
-          categories denied by default; cookies are only set after you
-          accept analytics in our consent banner. Even then, Google
-          Analytics processes a truncated version of your IP address,
-          and never receives your name, email, or other directly
-          identifying information from us. Google acts as a data
-          processor on our behalf, and may also process the data as an
-          independent controller under its own terms; see Google's
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>
-          and
-          <a href="https://business.safety.google/privacy/" target="_blank" rel="noopener noreferrer">business privacy notices</a>
-          for details.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3 class="entry-title">consent</h3>
-        <p>
-          On your first visit, a banner asks whether you'd like to allow
-          analytics cookies. You can choose <em>Decline</em> or
-          <em>Accept analytics</em>; both choices are remembered for
-          12 months in your browser's <code>localStorage</code> (key
-          <code>dhiphos:consent</code>). To change your decision later,
-          use the
-          <a href="#" data-consent-open>Cookie preferences</a>
-          link in the footer of any page. We honor the
-          <strong>Global Privacy Control</strong> (GPC) signal: if your
-          browser sends GPC, we treat that as an automatic decline and
-          don't show the banner.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3 class="entry-title">cookies</h3>
-        <p>
-          We do not set first-party cookies of our own. If you accept
-          analytics, Google Analytics sets cookies (typically
-          <code>_ga</code> and <code>_ga_*</code>) used to distinguish
-          unique visitors and sessions. If you decline, no analytics
-          cookies are set. We do not use advertising pixels or
-          session-replay tools. You can also opt out at the browser
-          level by installing Google's
-          <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Analytics opt-out browser add-on</a>
-          or by using a tracker-blocking extension.
-        </p>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="h-use">
-      <h2 id="h-use" class="section"><span class="caret" aria-hidden="true"></span>what we use it for</h2>
-      <p>
-        We use what you send us only to respond to your inquiry and to
-        deliver the products or services you've asked about. We do not sell,
-        rent, or share your personal data with third parties for marketing.
-      </p>
-    </section>
-
-    <section class="block" aria-labelledby="h-third">
-      <h2 id="h-third" class="section"><span class="caret" aria-hidden="true"></span>hosting &amp; third parties</h2>
-
-      <div class="entry">
-        <h3 class="entry-title">hosting</h3>
-        <p>
-          The site is hosted on <strong>GitHub Pages</strong> (operated by
-          GitHub, Inc.) and served from a global CDN, which may briefly
-          route requests through nodes outside India. The host receives the
-          standard server-log fields described above; GitHub's privacy
-          practices apply to those logs.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3 class="entry-title">analytics-provider</h3>
-        <p>
-          Google Analytics is provided by <strong>Google LLC</strong>
-          (and, for visitors in the EEA / UK / Switzerland, Google
-          Ireland Limited). Analytics data may be processed on
-          servers outside India, including in the United States and
-          the European Union, under Google's standard contractual
-          terms.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h3 class="entry-title">email-provider</h3>
-        <p>
-          Email sent to <code>info@dhiphos.com</code> is processed by
-          <strong>Zoho Mail</strong>, our mailbox provider, who acts as a
-          data processor on our behalf.
-        </p>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="h-rights">
-      <h2 id="h-rights" class="section"><span class="caret" aria-hidden="true"></span>your rights</h2>
-      <p>
-        Under the Digital Personal Data Protection Act, 2023 (India) and
-        comparable laws (including the EU GDPR), you have the right to
-        access the personal data we hold about you, ask us to correct or
-        delete it, and withdraw consent for any processing that depends on
-        it. To exercise any of these rights, email
-        <a href="mailto:info@dhiphos.com">info@dhiphos.com</a>. We aim to
-        respond within 30 days.
-      </p>
-    </section>
-
-    <section class="block" aria-labelledby="h-children">
-      <h2 id="h-children" class="section"><span class="caret" aria-hidden="true"></span>children</h2>
-      <p>
-        This website and our services are not directed at people under 18.
-        We do not knowingly collect personal data from children.
-      </p>
-    </section>
-
-    <section class="block" aria-labelledby="h-changes">
-      <h2 id="h-changes" class="section"><span class="caret" aria-hidden="true"></span>changes</h2>
-      <p>
-        If we update this notice, we will post the new version on this page
-        and refresh the &ldquo;Last updated&rdquo; date at the top.
-      </p>
-    </section>
-
-    <section class="block" aria-labelledby="h-contact">
-      <h2 id="h-contact" class="section"><span class="caret" aria-hidden="true"></span>contact</h2>
-      <p>
-        For any privacy-related question or request:
-      </p>
-      <p>
-        <a href="mailto:info@dhiphos.com">info@dhiphos.com</a><br />
-        Dhiphos Private Limited<br />
-        Bengaluru, India
-      </p>
-    </section>
-
+    <section class="block" aria-labelledby="h-use"><h2 id="h-use">How we use inquiries</h2>
+      <p>We use the information you send to answer your inquiry and deliver the services you request. We do not sell, rent, or share your personal data with third parties for marketing.</p></section>
+    <section class="block" aria-labelledby="h-third"><h2 id="h-third">Service providers</h2>
+      <p><strong>GitHub Pages</strong> hosts this site and logs visitor IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a>.</p>
+      <p><strong>Google Analytics</strong> provides site measurement. Google may process data outside India. <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
+      <p><strong>Zoho Mail</strong> processes messages sent to our company mailbox.</p></section>
+    <section class="block" aria-labelledby="h-rights"><h2 id="h-rights">Your requests</h2>
+      <p>You can ask to access, correct, or delete personal information we hold about you, or withdraw consent where processing depends on it. Email <a href="mailto:info@dhiphos.com">info@dhiphos.com</a>. We aim to respond within 30 days.</p></section>
+    <section class="block" aria-labelledby="h-children"><h2 id="h-children">Children</h2>
+      <p>Our site and services are intended for adults. We do not knowingly collect personal data from children.</p></section>
+    <section class="block" aria-labelledby="h-changes"><h2 id="h-changes">Updates</h2>
+      <p>We publish changes on this page and update the date above.</p></section>
+    <section class="block" aria-labelledby="h-contact"><h2 id="h-contact">Privacy contact</h2>
+      <p>Dhiphos Private Limited, Bengaluru, India<br><a href="mailto:info@dhiphos.com">info@dhiphos.com</a></p></section>
   </main>
-
-  <footer class="foot" role="contentinfo">
-    <div class="foot-wrap">
-      <p class="foot-row foot-contact">
-        <span class="caret" aria-hidden="true"></span>
+  <footer class="site-footer">
+    <div class="frame">
+      <div class="footer-main">
+        <a class="wordmark" href="index.html" aria-label="Dhiphos home"><img src="assets/img/logo-dark.svg?v=polished-silver" alt="" width="34" height="34"><span>Dhiphos</span></a>
         <a href="mailto:info@dhiphos.com">info@dhiphos.com</a>
-        <span class="foot-sep" aria-hidden="true"></span>
-        <a class="social-link"
-           href="https://www.linkedin.com/company/dhiphos"
-           target="_blank" rel="noopener noreferrer"
-           aria-label="Dhiphos on LinkedIn">
-          <svg class="social-icon" viewBox="0 0 24 24"
-               width="18" height="18" aria-hidden="true" focusable="false">
-            <path fill="currentColor"
-                  d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.27 2.36 4.27 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
-          </svg>
-          <span class="visually-hidden">LinkedIn</span>
-        </a>
-      </p>
-      <p class="foot-legal small muted">
-        &copy; <span id="year"></span> &middot; Dhiphos Private Limited &middot; Bengaluru, India
-        <span class="foot-sep" aria-hidden="true"></span>
+        <a href="https://www.linkedin.com/company/dhiphos">LinkedIn</a>
+      </div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> Dhiphos Private Limited · Bengaluru, India</span>
         <a href="privacy.html">Privacy</a>
-        <span class="foot-sep" aria-hidden="true"></span>
-        <a href="#h-collect" data-consent-open>Cookie preferences</a>
-      </p>
+        <a href="privacy.html#h-collect" data-consent-open>Cookie preferences</a>
+      </div>
     </div>
   </footer>
-
-  <script src="assets/js/script.js" defer></script>
 </body>
 </html>

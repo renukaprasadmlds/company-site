@@ -105,13 +105,11 @@
     wrap.innerHTML =
       '<div class="consent-inner">' +
         '<p class="consent-title" id="consent-title">' +
-          '<span class="caret" aria-hidden="true"></span>cookies' +
+          'Cookie preferences' +
         '</p>' +
         '<p class="consent-body" id="consent-body">' +
-          'We use Google Analytics to understand how visitors use this ' +
-          'site. It sets cookies in your browser. We don\u2019t run ads ' +
-          'or share your data for marketing. See our ' +
-          '<a href="privacy.html#h-collect">privacy notice</a> for details.' +
+          'Allow analytics cookies to help us understand how visitors use the site. ' +
+          '<a href="/privacy.html#h-collect">Privacy notice</a>.' +
         '</p>' +
         '<div class="consent-actions">' +
           '<button type="button" class="btn consent-decline" data-choice="denied">' +
@@ -143,48 +141,33 @@
     return wrap;
   }
 
-  function showBanner() {
-    if (bannerEl) return;
-    if (!document.body) {
-      document.addEventListener("DOMContentLoaded", showBanner, { once: true });
+  function showBanner(trigger) {
+    if (bannerEl) {
+      if (trigger) {
+        lastFocusedEl = trigger;
+        bannerEl.querySelector("button").focus();
+      }
       return;
     }
-    lastFocusedEl = document.activeElement;
+    if (!document.body) {
+      document.addEventListener("DOMContentLoaded", function () { showBanner(trigger); }, { once: true });
+      return;
+    }
+    lastFocusedEl = trigger || null;
     bannerEl = buildBanner();
     document.body.appendChild(bannerEl);
 
-    // Force a layout pass, then add the visible class so the
-    // CSS transition runs from hidden -> visible state.
-    requestAnimationFrame(function () {
-      if (bannerEl) bannerEl.classList.add("is-visible");
-    });
-
-    // Move focus to the Accept button after the slide-in finishes.
-    // Quick enough not to feel stolen, slow enough that screen
-    // readers announce the dialog.
-    setTimeout(function () {
-      if (!bannerEl) return;
-      var accept = bannerEl.querySelector(".consent-accept");
-      if (accept) accept.focus();
-    }, 240);
+    if (trigger) bannerEl.querySelector("button").focus();
   }
 
   function hideBanner() {
     if (!bannerEl) return;
-    var node = bannerEl;
+    bannerEl.remove();
     bannerEl = null;
-    node.classList.remove("is-visible");
-    // Match the CSS transition before removing the node.
-    setTimeout(function () {
-      if (node.parentNode) node.parentNode.removeChild(node);
-      // Restore focus to whatever the user was on before the banner
-      // appeared. Avoid stealing focus if they've moved on.
-      if (lastFocusedEl && document.contains(lastFocusedEl) &&
-          typeof lastFocusedEl.focus === "function") {
-        try { lastFocusedEl.focus({ preventScroll: true }); } catch (e) {}
-      }
-      lastFocusedEl = null;
-    }, 220);
+    if (lastFocusedEl && document.contains(lastFocusedEl)) {
+      lastFocusedEl.focus({ preventScroll: true });
+    }
+    lastFocusedEl = null;
   }
 
   function choose(choice) {
@@ -237,6 +220,6 @@
     var trigger = t.closest("[data-consent-open]");
     if (!trigger) return;
     e.preventDefault();
-    showBanner();
+    showBanner(trigger);
   });
 })();

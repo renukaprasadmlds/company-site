@@ -1,27 +1,27 @@
 {
   "name": "Dhiphos",
   "short_name": "Dhiphos",
-  "description": "Industrial software for modern manufacturing — MES/MOM, IIoT edge, digital twins, physical AI.",
+  "description": "Manufacturing systems modernization and AI adoption for the shop floor.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
-  "background_color": "#1a1a1a",
+  "background_color": "#ffffff",
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "assets/img/favicon.svg",
+      "src": "assets/img/favicon.svg?v=polished-silver",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "assets/img/favicon-48.png",
+      "src": "assets/img/favicon-48.png?v=polished-silver",
       "sizes": "48x48",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/img/apple-touch-icon.png",
+      "src": "assets/img/apple-touch-icon.png?v=polished-silver",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
