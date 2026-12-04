@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
+  <title id="title">Industrial Execution Fabric</title>
+  <desc id="desc">Proposed architecture connecting enterprise applications, industrial intelligence, and physical equipment, while independent safety controls remain in place.</desc>
+  <style>
+    @font-face { font-family: "Barlow Semi Condensed"; src: url("../../../fonts/barlow-semi-condensed-semibold.woff2") format("woff2"); font-weight: 600; }
+    @font-face { font-family: Geist; src: url("../../../fonts/geist-sans.woff2") format("woff2"); font-weight: 100 900; }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" refX="8" refY="5" orient="auto">
+      <path d="M1 1L8 5L1 9" fill="none" stroke="#355564" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-back" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" refX="2" refY="5" orient="auto">
+      <path d="M9 1L2 5L9 9" fill="none" stroke="#355564" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <g id="schematic">
+    <rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+    <text x="32" y="42" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="32" font-weight="600" fill="#252728" text-anchor="start">Industrial Execution Fabric</text>
+    <text x="32" y="69" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5a60" text-anchor="start">Technology vision — proposed architecture.</text>
+    <rect x="150" y="95" width="700" height="88" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
+    <text x="500.0" y="126" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Enterprise systems</text>
+    <text x="500.0" y="151" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">ERP · MES / MOM · QMS · PLM · EAM</text>
+    <path d="M500 183V216" fill="none" stroke="#355564" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arrow-back)" marker-end="url(#arrow)"/>
+    <text x="485" y="207" font-family="Geist, Arial, sans-serif" font-size="14" fill="#4e5a60" text-anchor="end">Orders and requirements</text>
+    <text x="515" y="207" font-family="Geist, Arial, sans-serif" font-size="14" fill="#4e5a60">Confirmed transactions</text>
+    <rect x="70" y="222" width="860" height="219" rx="2" fill="#f1f4f5" stroke="#355564" stroke-width="1.5"/>
+    <text x="500" y="253" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Industrial Execution Fabric</text>
+    <rect x="88" y="269" width="268" height="67" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
+    <text x="222.0" y="300" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Manufacturing context</text>
+    <text x="222.0" y="325" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">Orders · Assets · Operations</text>
+    <rect x="364" y="269" width="268" height="67" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
+    <text x="498.0" y="300" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Industrial capabilities</text>
+    <text x="498.0" y="325" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">Meaningful operational interfaces</text>
+    <rect x="640" y="269" width="268" height="67" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
+    <text x="774.0" y="300" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Intelligence integration</text>
+    <text x="774.0" y="325" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">Vision · Models · Agents</text>
+    <rect x="88" y="347" width="268" height="67" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
+    <text x="222.0" y="378" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Decision orchestration</text>
+    <text x="222.0" y="403" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">Rules · Workflow · State</text>
+    <rect x="364" y="347" width="268" height="67" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
+    <text x="498.0" y="378" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Governed execution</text>
+    <text x="498.0" y="403" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">Authorization · Transactions</text>
+    <rect x="640" y="347" width="268" height="67" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
+    <text x="774.0" y="378" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Operational evidence</text>
+    <text x="774.0" y="403" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">Observations · Verified outcomes</text>
+    <path d="M250 441V480" fill="none" stroke="#355564" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arrow-back)" marker-end="url(#arrow)"/>
+    <path d="M750 441V480" fill="none" stroke="#355564" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arrow-back)" marker-end="url(#arrow)"/>
+    <rect x="45" y="486" width="410" height="103" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
+    <text x="250.0" y="517" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Physical AI &amp; intelligent services</text>
+    <text x="250.0" y="542" font-family="Geist, Arial, sans-serif" font-size="14" font-weight="400" fill="#4e5a60" text-anchor="middle">Computer vision · Intelligent robots · Digital twins</text>
+    <text x="250.0" y="563" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">AI models and agents support decisions</text>
+    <rect x="545" y="486" width="410" height="103" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
+    <text x="750.0" y="517" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Industrial automation &amp; assets</text>
+    <text x="750.0" y="542" font-family="Geist, Arial, sans-serif" font-size="14" font-weight="400" fill="#4e5a60" text-anchor="middle">PLCs · Machine controllers · Sensors · Equipment</text>
+    <text x="750.0" y="563" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">Existing safety systems remain independent</text>
+    <path d="M545 538H455" fill="none" stroke="#355564" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+    <text x="500" y="530" font-family="Geist, Arial, sans-serif" font-size="14" fill="#4e5a60" text-anchor="middle">Signals</text>
+    <text x="500" y="622" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">Machine controllers run deterministic loops. Independent safety systems enforce equipment interlocks.</text>
+    <g>
+      <rect x="363" y="449" width="274" height="31" rx="1" fill="#355564"/>
+      <text x="500" y="470" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#ffffff">Industrial connectivity</text>
+    </g>
+  </g>
+</svg>

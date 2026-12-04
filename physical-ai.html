@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Physical AI for manufacturing | Dhiphos</title>
+    <meta
+      name="description"
+      content="Explore how industrial perception, simulation and governed workflows could connect observations to verified manufacturing actions."
+    />
+    <meta name="color-scheme" content="only light" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=polished-silver" />
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png?v=polished-silver" />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=polished-silver" />
+    <link rel="manifest" href="manifest.webmanifest?v=polished-silver" />
+    <link rel="canonical" href="https://dhiphos.com/physical-ai.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dhiphos" />
+    <meta property="og:title" content="Physical AI for manufacturing | Dhiphos" />
+    <meta
+      property="og:description"
+      content="Explore how industrial perception, simulation and governed workflows could connect observations to verified manufacturing actions."
+    />
+    <meta property="og:url" content="https://dhiphos.com/physical-ai.html" />
+    <meta property="og:image" content="https://dhiphos.com/assets/img/robotic-inspection.webp" />
+    <meta
+      property="og:image:alt"
+      content="A robot positions a machined component in a guarded vision inspection cell"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="assets/fonts/geist-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/illustrations.css" />
+    <script src="assets/js/analytics.js"></script>
+    <script src="assets/js/consent.js" defer></script>
+    <script src="assets/js/script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="masthead">
+      <div class="frame masthead-inner">
+        <a class="wordmark" href="index.html" aria-label="Dhiphos home"
+          ><img src="assets/img/logo-light.svg?v=polished-silver" alt="" width="44" height="44" /><span
+            >Dhiphos</span
+          ></a
+        >
+        <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+        <nav id="primary-nav" aria-label="Primary navigation">
+          <a href="technology.html">Technology</a>
+          <a href="manufacturing-systems.html">Manufacturing Systems</a>
+          <a href="ai-adoption.html">Applied AI</a>
+          <a href="physical-ai.html" aria-current="page">Physical AI</a>
+          <a href="work.html">Selected Work</a>
+          <a href="company.html">Company</a>
+          <a href="contact.html" class="nav-contact">Work with us</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <header class="chapter-hero">
+        <div class="frame split-layout">
+          <div>
+            <p class="eyebrow">Emerging technology focus</p>
+            <h1>Bringing intelligence into the physical world of manufacturing.</h1>
+            <p class="intro-copy">
+              Physical AI combines perception, reasoning, simulation and action. Dhiphos is exploring how these
+              capabilities could participate in production workflows alongside existing equipment, people and controls.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="design-partners.html">Explore a collaboration</a>
+              <a class="button secondary" href="#lifecycle">See the lifecycle</a>
+            </div>
+          </div>
+          <picture class="editorial-photo">
+            <img
+              src="assets/img/robotic-inspection.webp"
+              srcset="assets/img/robotic-inspection-small.webp 640w, assets/img/robotic-inspection.webp 1280w"
+              sizes="(max-width: 48rem) 92vw, (max-width: 94rem) 48vw, 44rem"
+              width="1280"
+              height="720"
+              alt="A robot-mounted camera inspects an aluminium casting under controlled light."
+              fetchpriority="high"
+            />
+          </picture>
+        </div>
+      </header>
+      <section class="section-space">
+        <div class="frame">
+          <header class="section-heading">
+            <div>
+              <p class="eyebrow">The industrial challenge</p>
+              <h2>A machine may understand what it sees. A factory must understand what it means.</h2>
+            </div>
+            <div class="heading-aside">
+              <p>
+                A camera can flag a possible defect. Before a factory changes the job, it must identify the component,
+                order and operation, find the applicable quality rule, check who may act and confirm which records
+                changed.
+              </p>
+            </div>
+          </header>
+          <div class="reading-pair">
+            <p>
+              Physical AI uses observations of the physical world to help a system perform a task. Computer vision and
+              sensor fusion can locate a component. A world model or simulation can help an engineer explore what might
+              happen next.
+            </p>
+            <p>
+              Inference can run near the equipment when latency, connectivity or data handling matter. A person might
+              use the result to inspect a part, or a validated cell might perform an authorized action within a defined
+              operating envelope.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="lifecycle" class="section-space practice-section">
+        <div class="frame">
+          <header class="section-heading">
+            <div>
+              <p class="eyebrow">Observation-to-action lifecycle</p>
+              <h2>Follow one observation through the plant.</h2>
+            </div>
+            <div class="heading-aside">
+              <p>
+                This conceptual inspection workflow carries manufacturing context through each step. A recommendation
+                can stop at review. A recorded command needs an observed outcome.
+              </p>
+            </div>
+          </header>
+          <figure
+            class="industrial-figure"
+            aria-label="Illustrative observation-to-action lifecycle for inspection of a manufactured part"
+          >
+            <div class="diagram-wide">
+              <svg
+                viewBox="0 0 1000 395"
+                role="img"
+                aria-label="Sensor evidence is matched to the part and evaluated. A request needs authorisation before execution. Failed checks pause it for review. Verified outcomes feed back into the production record."
+              >
+                <use href="assets/img/diagrams/industrial/04-observation-to-action.svg#schematic" />
+              </svg>
+            </div>
+            <div class="diagram-narrow">
+              <ol class="event-trace">
+                <li>
+                  <strong>Observe</strong>
+                  <p>Capture an inspection image and its timestamp.</p>
+                </li>
+                <li>
+                  <strong>Understand</strong>
+                  <p>Identify the component, production order and operation.</p>
+                </li>
+                <li>
+                  <strong>Decide</strong>
+                  <p>Evaluate the observation against the applicable quality rule.</p>
+                </li>
+                <li class="event-gate">
+                  <strong>Authorise</strong>
+                  <p>
+                    Check plant state and reviewer authority. If a required check fails, pause the request for human
+                    review.
+                  </p>
+                </li>
+                <li>
+                  <strong>Execute</strong>
+                  <p>Submit the approved quality hold to the execution system.</p>
+                </li>
+                <li>
+                  <strong>Verify</strong>
+                  <p>Read back the result and record the evidence against the part and operation.</p>
+                </li>
+              </ol>
+            </div>
+            <a class="diagram-link" href="assets/img/diagrams/industrial/04-observation-to-action.svg"
+              >View the lifecycle diagram (SVG)</a
+            >
+          </figure>
+        </div>
+      </section>
+      <section class="section-space">
+        <div class="frame">
+          <header class="section-heading">
+            <div>
+              <p class="eyebrow">Focus areas</p>
+              <h2>Where we are exploring Physical AI.</h2>
+            </div>
+            <div class="heading-aside">
+              <p>
+                The research questions below guide prospective collaborations with manufacturers and machine builders.
+              </p>
+            </div>
+          </header>
+          <div class="focus-grid">
+            <article>
+              <h3>Industrial visual intelligence</h3>
+              <p>Can a camera reliably distinguish a surface feature from glare, tool marks or a change of lighting?</p>
+            </article>
+            <article>
+              <h3>Manufacturing process understanding</h3>
+              <p>Can observations be matched to the correct revision and step of a manual or automated operation?</p>
+            </article>
+            <article>
+              <h3>Intelligent machine integration</h3>
+              <p>What interface lets a robot request work while the cell controller owns state and motion?</p>
+            </article>
+            <article>
+              <h3>Digital twins and simulation</h3>
+              <p>
+                Which aspects of a fixture, workpiece or motion need to match the cell for a simulation to be useful?
+              </p>
+            </article>
+            <article>
+              <h3>Manufacturing context</h3>
+              <p>How can a visual event inherit the right order, component identity and inspection requirement?</p>
+            </article>
+            <article>
+              <h3>Governed operational execution</h3>
+              <p>Who authorizes a proposed action, and what evidence shows that it actually happened?</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section-space feature-section">
+        <div class="frame">
+          <div class="split-layout">
+            <picture class="editorial-photo">
+              <img
+                src="assets/img/cell-simulation.webp"
+                srcset="assets/img/cell-simulation-small.webp 640w, assets/img/cell-simulation.webp 1280w"
+                sizes="(max-width: 48rem) 92vw, (max-width: 94rem) 48vw, 44rem"
+                width="1280"
+                height="720"
+                alt="A monitor shows a simulated robot and fixture alongside the corresponding guarded cell."
+                loading="lazy"
+              />
+            </picture>
+            <div>
+              <p class="eyebrow">Engineering ecosystem</p>
+              <h2>Build around the equipment and constraints of the cell.</h2>
+              <p class="section-intro">
+                These are examples of technologies a team could evaluate for a particular experiment. Selection depends
+                on the plant’s interfaces, timing, environment and validation needs.
+              </p>
+            </div>
+          </div>
+          <div class="ecosystem">
+            <details>
+              <summary>Simulation, scene exchange and robotics</summary>
+              <p>
+                NVIDIA Omniverse provides components for industrial simulation and digital twins. OpenUSD represents and
+                exchanges scene descriptions. NVIDIA Isaac supplies robotics development and simulation tools. ROS 2
+                provides software interfaces and communication for robotics applications.
+              </p>
+              <p class="source-links">
+                <a class="text-link" href="https://www.nvidia.com/en-us/omniverse/">Omniverse</a>
+                <a class="text-link" href="https://openusd.org/release/index.html">OpenUSD</a>
+                <a class="text-link" href="https://developer.nvidia.com/isaac">Isaac</a>
+                <a class="text-link" href="https://www.ros.org/">ROS</a>
+              </p>
+            </details>
+            <details>
+              <summary>World models and visual intelligence</summary>
+              <p>
+                NVIDIA Cosmos offers world foundation models and tools for generating synthetic data. Metropolis
+                includes tools for video analytics, and DeepStream supports accelerated video and sensor processing
+                pipelines.
+              </p>
+              <p class="source-links">
+                <a class="text-link" href="https://www.nvidia.com/en-us/ai/cosmos/">Cosmos</a>
+                <a
+                  class="text-link"
+                  href="https://www.nvidia.com/en-us/autonomous-machines/intelligent-video-analytics-platform/"
+                  >Metropolis</a
+                >
+                <a class="text-link" href="https://docs.nvidia.com/deepstream/text/DS_Overview">DeepStream</a>
+              </p>
+            </details>
+            <details>
+              <summary>Edge computing and plant interfaces</summary>
+              <p>
+                NVIDIA Jetson modules and IGX industrial edge systems are examples of computing platforms for inference
+                near equipment. OPC UA supports industrial information exchange. MQTT supports publish/subscribe
+                messaging between devices and applications.
+              </p>
+              <p class="source-links">
+                <a class="text-link" href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/"
+                  >Jetson</a
+                >
+                <a class="text-link" href="https://www.nvidia.com/en-us/edge-computing/products/igx/">IGX</a>
+                <a class="text-link" href="https://opcfoundation.org/about/opc-technologies/opc-ua/">OPC UA</a>
+                <a class="text-link" href="https://mqtt.org/">MQTT</a>
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="section-space">
+        <div class="frame">
+          <header class="section-heading">
+            <div>
+              <p class="eyebrow">Illustrative scenarios</p>
+              <h2>Three questions for an industrial pilot.</h2>
+            </div>
+          </header>
+          <article class="detail-row">
+            <h3>Visual manufacturing verification</h3>
+            <div>
+              <p>
+                Does the observed assembly step match the procedure for this variant? Present the image, revision and
+                operation together for the operator.
+              </p>
+            </div>
+          </article>
+          <article class="detail-row">
+            <h3>Intelligent quality workflow</h3>
+            <div>
+              <p>
+                Does an inspection finding justify a review or hold? Use the applicable quality rule, obtain
+                authorization and record the disposition.
+              </p>
+            </div>
+          </article>
+          <article class="detail-row">
+            <h3>Intelligent machine coordination</h3>
+            <div>
+              <p>
+                Is the correct part, tool and cell available for the next request? Let the local controller validate the
+                request and report completion.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section-space ink-section">
+        <div class="frame">
+          <div class="vision-split">
+            <div>
+              <p class="eyebrow">Safety and reliability</p>
+              <h2>Keep control and authorization explicit.</h2>
+            </div>
+            <div>
+              <p>
+                Deterministic controllers retain time-critical control. Safety-rated systems and independent interlocks
+                enforce protective functions. Check the machine state and permissions before accepting an operational
+                request.
+              </p>
+              <p>
+                Uncertain observations go to human review. A stale state, timeout or missing confirmation suspends the
+                workflow for reconciliation. Record the evidence, authority and outcome so the plant can reconstruct the
+                decision.
+              </p>
+              <a class="text-link" href="technology.html#fabric">Explore governed execution</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="contact-band">
+        <div class="frame band-inner">
+          <div>
+            <h2>Explore Physical AI in your manufacturing environment.</h2>
+            <p>Describe the physical task, existing equipment and evidence you would need before extending a trial.</p>
+          </div>
+          <a class="button primary" href="design-partners.html">Discuss an experiment</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="frame">
+        <div class="footer-directory">
+          <div>
+            <a class="wordmark" href="index.html" aria-label="Dhiphos home"
+              ><img src="assets/img/logo-dark.svg?v=polished-silver" alt="" width="34" height="34" /><span
+                >Dhiphos</span
+              ></a
+            >
+            <p>Intelligence meets industry.</p>
+          </div>
+          <div class="footer-column">
+            <p>Technology</p>
+            <a href="technology.html">Technology direction</a
+            ><a href="technology.html#fabric">Industrial Execution Fabric</a>
+          </div>
+          <div class="footer-column">
+            <p>Capabilities</p>
+            <a href="manufacturing-systems.html">Manufacturing Systems</a><a href="ai-adoption.html">Applied AI</a
+            ><a href="physical-ai.html">Physical AI</a><a href="sap-dm-migration.html">SAP modernization</a>
+          </div>
+          <div class="footer-column">
+            <p>Company</p>
+            <a href="company.html">About Dhiphos</a><a href="work.html">Selected Work</a
+            ><a href="design-partners.html">Design partners</a>
+          </div>
+          <div class="footer-column">
+            <p>Contact</p>
+            <a href="contact.html">Work with us</a><a href="mailto:info@dhiphos.com">info@dhiphos.com</a
+            ><a href="https://www.linkedin.com/company/dhiphos">LinkedIn</a>
+          </div>
+        </div>
+        <div class="footer-legal">
+          <span>© <span id="year">2026</span> Dhiphos Private Limited · Bengaluru, India</span
+          ><a href="privacy.html">Privacy</a><a href="privacy.html#h-collect" data-consent-open>Cookie preferences</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+/* Diagrams use their available column width, including when nested beside copy. */
+.industrial-figure {
+  container: illustration / inline-size;
+  min-width: 0;
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+}
+.industrial-figure p, .industrial-figure dl { margin: 0; }
+.industrial-figure .diagram-overline {
+  margin: 0 0 .65rem;
+  color: var(--muted);
+  font: 500 .8rem/1.45 var(--mono);
+}
+.diagram-wide { display: none; }
+.diagram-wide svg { display: block; height: auto; width: 100%; }
+.industrial-figure .diagram-link {
+  display: inline-block;
+  padding-block: .65rem;
+  color: var(--accent);
+  font-size: .875rem;
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
+.industrial-figure .diagram-link:hover { color: var(--accent-hover); }
+.signal-path, .event-trace, .fabric-inventory { margin: 0; padding: 0; list-style: none; }
+.signal-path {
+  display: grid;
+  gap: 1.4rem;
+  padding: clamp(1rem, 3.5cqi, 2.5rem);
+  background: var(--panel);
+  border-block: 1px solid var(--line);
+}
+.signal-path li { min-width: 0; }
+.signal-path svg { display: block; width: 9rem; max-width: 100%; height: auto; margin-bottom: .5rem; }
+.diagram-lines {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.diagram-return-line { stroke-dasharray: 3 4; }
+.signal-path strong, .event-trace strong, .capability-trace dt, .fabric-tier > strong, .fabric-core > strong {
+  display: block;
+  font: 600 1.55rem/1.12 var(--heading);
+}
+.signal-path p, .event-trace p, .capability-trace dd, .diagram-note, .fabric-boundary,
+.practice-sources section > p:not(.diagram-overline), .practice-research > p:not(.diagram-overline) {
+  margin-top: .45rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.industrial-figure .signal-feedback {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  padding: .85rem clamp(1rem, 3.5cqi, 2.5rem);
+  border-bottom: 1px solid var(--line);
+  color: var(--accent);
+}
+.signal-feedback span { flex: none; font-family: var(--mono); }
+.practice-confluence {
+  display: grid;
+  align-items: center;
+  border-block: 1px solid var(--line);
+}
+.practice-sources { min-width: 0; }
+.practice-sources section, .practice-research { padding: 1.35rem clamp(1rem, 3cqi, 2rem); }
+.practice-sources section + section { border-top: 1px solid var(--line); }
+.practice-confluence .text-link { display: inline-block; padding-block: .6rem .2rem; }
+.practice-junction { display: none; }
+.practice-research { background: var(--panel); border-inline-start: 3px solid var(--accent); }
+.industrial-figure .research-connection { color: var(--muted); padding: .85rem 0 0; max-width: 78ch; }
+.fabric-tier { padding: 1rem; background: var(--panel); border-top: 2px solid var(--control); }
+.fabric-inventory { display: flex; flex-wrap: wrap; gap: .2rem 1rem; margin-top: .55rem; color: var(--muted); }
+.fabric-inventory li { line-height: 1.55; }
+.fabric-exchange { display: flex; gap: .45rem 1.2rem; flex-wrap: wrap; padding: .6rem 0; }
+.fabric-exchange span { color: var(--muted); font: 500 .85rem/1.45 var(--mono); }
+.fabric-exchange b { color: var(--accent); }
+.fabric-core { padding: clamp(1rem, 3cqi, 2rem); background: var(--graphite); color: var(--on-dark); }
+.industrial-figure .fabric-core .diagram-overline { color: var(--on-dark-muted); }
+.industrial-figure .fabric-functions { margin-top: 1.15rem; display: grid; gap: 1rem; }
+.fabric-functions > div { border-top: 1px solid var(--control); padding-top: .6rem; }
+.fabric-functions dt { font-weight: 600; }
+.fabric-functions dd { margin: .15rem 0 0; color: var(--on-dark-muted); line-height: 1.5; }
+.industrial-figure .fabric-boundary, .industrial-figure .diagram-note {
+  padding: .85rem 0 .2rem;
+}
+.event-trace { padding-inline-start: 1.45rem; }
+.event-trace li { position: relative; border-left: 1px solid var(--control); padding: .3rem 0 1.3rem 1.15rem; }
+.event-trace li::before {
+  content: "";
+  position: absolute; left: -.29rem; top: .9rem;
+  width: .5rem; height: .5rem;
+  background: var(--page); border: 2px solid var(--accent); border-radius: 50%;
+}
+.event-trace .event-gate::before { background: var(--accent); border-radius: 0; transform: rotate(45deg); }
+.event-trace .event-gate strong { color: var(--accent); }
+.event-trace li:last-child { padding-bottom: .3rem; }
+.capability-trace { border-block-start: 2px solid var(--accent); }
+.capability-trace > div { padding: .9rem 0; border-bottom: 1px solid var(--line); }
+.capability-trace dd { margin-left: 0; }
+@container illustration (min-width: 32rem) {
+  .fabric-functions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .capability-trace > div { display: grid; align-items: baseline; grid-template-columns: 1fr 1.15fr; gap: 1rem; }
+}
+@container illustration (min-width: 43rem) {
+  .signal-path { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .practice-confluence { grid-template-columns: minmax(0, 1.2fr) 4.3rem minmax(0, .9fr); }
+  .practice-junction {
+    display: block;
+    width: 100%; height: 100%;
+    fill: none; stroke: var(--accent); stroke-width: 1.5;
+  }
+}
+/* Below this width the schematic's fixed-coordinate labels would be too small. */
+@container illustration (min-width: 56rem) {
+  .diagram-narrow { display: none; }
+  .diagram-wide { display: block; }
+}

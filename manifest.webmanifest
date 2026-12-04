@@ -1,7 +1,7 @@
 {
   "name": "Dhiphos",
   "short_name": "Dhiphos",
-  "description": "Manufacturing systems modernization and AI adoption for the shop floor.",
+  "description": "Dhiphos connects manufacturing systems, industrial equipment and artificial intelligence to build the foundations of intelligent manufacturing.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
