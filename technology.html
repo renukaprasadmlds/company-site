@@ -63,8 +63,8 @@
             <p class="eyebrow">Technology direction</p>
             <h1>Software infrastructure for intelligent manufacturing.</h1>
             <p class="intro-copy">
-              A controller sees machine state. A planning system sees an order. Our proposed architecture brings those
-              views together so a decision can be authorized, carried out and traced to its production outcome.
+              A controller sees machine state. A planning system sees an order. Our proposed architecture would connect
+              the machine state to the order so the plant could authorize an action and trace the result.
             </p>
             <div class="hero-actions">
               <a class="button primary" href="#fabric">Explore the architecture</a>
@@ -94,8 +94,8 @@
             <div class="heading-aside">
               <p>
                 The Industrial Execution Fabric is our working concept for software between enterprise applications and
-                physical operations. It would use the interfaces already available in a plant. Orders, observations and
-                confirmations travel in both directions.
+                physical operations. It would use the interfaces already available in a plant. For example, a plant
+                could send an order to a cell and receive the inspection result against that same order.
               </p>
             </div>
           </header>
@@ -107,7 +107,7 @@
               <svg
                 viewBox="0 0 1000 650"
                 role="img"
-                aria-label="Proposed architecture. Enterprise systems exchange orders and confirmed results with the Fabric. Its context, capabilities, intelligence, orchestration, authorisation and evidence layers connect to AI services and industrial equipment through two-way interfaces. Safety controllers remain independent."
+                aria-label="Proposed architecture. Enterprise systems exchange orders and confirmed results with the Fabric. Its context, capabilities, intelligence, orchestration, authorization and evidence layers connect to AI services and industrial equipment through two-way interfaces. Safety controllers remain independent."
               >
                 <use href="assets/img/diagrams/industrial/03-industrial-execution-fabric.svg#schematic" />
               </svg>
@@ -157,7 +157,7 @@
                   </div>
                   <div>
                     <dt>Operational evidence</dt>
-                    <dd>Record what was requested, authorised and confirmed.</dd>
+                    <dd>Record what was requested, authorized and confirmed.</dd>
                   </div>
                 </dl>
               </div>
@@ -265,8 +265,8 @@
               <p class="eyebrow">Illustrative workflow</p>
               <h2>From a suspected defect to a verified disposition.</h2>
               <p class="section-intro">
-                A camera flags a surface on one component. The proposed workflow first resolves its serial number,
-                production order and inspection step. The applicable quality rule determines whether review is needed.
+                A camera flags a possible surface defect. The proposed workflow links the image to the component’s
+                serial number, production order and inspection step. The applicable quality rule determines whether review is needed.
               </p>
               <p class="reading-copy">
                 A quality engineer checks the evidence and authorizes a hold. The execution system posts the transaction
