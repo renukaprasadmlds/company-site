@@ -24,8 +24,11 @@
       content="Explore AI engineering for technical knowledge, industrial applications and software development, with evaluation against real manufacturing tasks."
     />
     <meta property="og:url" content="https://dhiphos.com/ai-adoption.html" />
-    <meta property="og:image" content="https://dhiphos.com/assets/img/work-instructions.webp" />
-    <meta property="og:image:alt" content="A technician compares a machined part with its drawing" />
+    <meta property="og:image" content="https://dhiphos.com/assets/img/ai-engineering-workstation.webp" />
+    <meta
+      property="og:image:alt"
+      content="Illustration. An engineer reviews manufacturing data and a component drawing on two monitors."
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
       {
@@ -74,22 +77,25 @@
             <p class="eyebrow">Engineering capabilities</p>
             <h1>AI Engineering</h1>
             <p class="intro-copy">
-              We help manufacturing and engineering teams use AI in the software they already work with. Start with a
-              task people repeat, the information they trust and a way to judge the result.
+              We build AI features around the documents, applications and development tools your team already uses. Each
+              workflow starts with a task and a person who can judge the result.
             </p>
             <div class="hero-actions">
               <a class="button primary" href="contact.html?interest=ai">Contact us</a>
               <a class="button secondary" href="#capabilities">Explore capabilities</a>
             </div>
           </div>
-          <picture class="editorial-photo"
+          <picture class="editorial-photo supplied-photo"
             ><img
-              src="assets/img/work-instructions.webp"
-              srcset="assets/img/work-instructions-small.webp 640w, assets/img/work-instructions.webp 1200w"
+              src="assets/img/ai-engineering-workstation.webp"
+              srcset="
+                assets/img/ai-engineering-workstation-small.webp 420w,
+                assets/img/ai-engineering-workstation.webp       745w
+              "
               sizes="(max-width: 48rem) 92vw, (max-width: 94rem) 44vw, 42rem"
-              width="1200"
-              height="900"
-              alt="A technician compares a machined bracket with its drawing on a tablet"
+              width="745"
+              height="483"
+              alt="An engineer reviews manufacturing data and a component drawing on two monitors."
               fetchpriority="high"
           /></picture>
         </div>
@@ -99,55 +105,48 @@
           <header class="section-heading">
             <div>
               <p class="eyebrow">Engineering work</p>
-              <h2>Where would AI help your team?</h2>
+              <h2>AI in everyday engineering work.</h2>
             </div>
           </header>
-          <article class="detail-row" id="agents">
-            <h3>Knowledge and workflow applications</h3>
-            <div>
-              <p>
-                Help an operator or engineer find an answer in approved technical documents. A retrieval assistant can
-                return the source and revision so the person doing the work can check it.
-              </p>
-            </div>
-          </article>
-          <article class="detail-row" id="applications">
-            <h3>AI in existing applications</h3>
-            <div>
-              <p>
-                Add a focused feature to a plant or business application, such as drafting a shift summary from selected
-                records. Define the data it may use and who reviews the output before it is shared.
-              </p>
-            </div>
-          </article>
-          <article class="detail-row" id="factory">
-            <h3>AI-assisted software engineering</h3>
-            <div>
-              <p>
-                Use AI to help engineers draft a change, write tests or understand unfamiliar code. The team keeps its
-                development tools, code review and release approvals.
-              </p>
-            </div>
-          </article>
-          <article class="detail-row" id="tuning">
-            <h3 id="rlhf">Model adaptation and evaluation</h3>
-            <div>
-              <p>
-                Test a model against representative tasks with domain specialists. Their review helps identify whether
-                better source material, a change to the application or model adaptation is worth pursuing.
-              </p>
-            </div>
-          </article>
+          <div class="ai-services">
+            <article class="detail-row" id="agents">
+              <h3>Knowledge and workflow applications</h3>
+              <div>
+                <p>
+                  Help an operator or engineer find an answer in approved technical documents. A retrieval assistant can
+                  return the source and revision so the person doing the work can check it.
+                </p>
+              </div>
+            </article>
+            <article class="detail-row" id="applications">
+              <h3>AI in existing applications</h3>
+              <div>
+                <p>
+                  Add a focused feature to a plant or business application, such as drafting a shift summary from
+                  selected records. Define the data it may use and who reviews the output before it is shared.
+                </p>
+              </div>
+            </article>
+            <article class="detail-row" id="factory">
+              <h3>AI-assisted software engineering</h3>
+              <div>
+                <p>
+                  Use AI to help engineers draft a change, write tests or understand unfamiliar code. The team keeps its
+                  development tools, code review and release approvals.
+                </p>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
-      <section class="practice-section" aria-labelledby="example-heading">
+      <section class="practice-section" id="tuning" aria-labelledby="example-heading">
         <div class="frame split-layout section-space">
           <div>
-            <p class="eyebrow">Illustrative walkthrough</p>
+            <p class="eyebrow" id="rlhf">Illustrative workflow</p>
             <h2 id="example-heading">Finding the approved checklist for Line 2.</h2>
             <p class="section-intro">
-              An operator needs the current changeover checklist. The agent’s job is to find the controlled document and
-              make its revision easy to check.
+              Before a changeover, an operator needs to know which instruction applies. In this example, an assistant
+              points to the controlled document and shows how to check its status.
             </p>
           </div>
           <dl class="instruction-sheet">
@@ -155,10 +154,12 @@
             <dd>“Where’s the approved changeover checklist for Line 2?”</dd>
             <dt>Retrieved source</dt>
             <dd><cite>Line 2 Changeover Checklist</cite> <span class="revision">Revision C</span></dd>
+            <dt>Review status</dt>
+            <dd>Approved for Line 2 by the document owner.</dd>
             <dt>At the point of use</dt>
             <dd>
-              The operator opens the linked checklist and checks that it covers this machine and job. If two revisions
-              conflict, the agent flags the conflict for the document owner.
+              The operator checks that the instruction covers this machine and job. If the source is missing or two
+              revisions conflict, the question goes to the document owner.
             </dd>
           </dl>
         </div>
@@ -166,46 +167,29 @@
       <section class="contact-band">
         <div class="frame band-inner">
           <div>
-            <h2>Which task would you start with?</h2>
-            <p>Describe the question, the information available and how your team would recognize a good answer.</p>
+            <h2>Explore AI in your workflows.</h2>
+            <p>Bring one task, the information it depends on and a way your team can check the result.</p>
           </div>
-          <a class="button primary" href="contact.html?interest=ai">Contact us</a>
+          <a class="button primary" href="contact.html?interest=ai">Discuss an AI workflow</a>
         </div>
       </section>
     </main>
     <footer class="site-footer">
       <div class="frame">
-        <div class="footer-directory">
-          <div>
-            <a class="wordmark" href="index.html" aria-label="Dhiphos home"
-              ><img src="assets/img/logo-dark.svg?v=polished-silver" alt="" width="34" height="34" /><span
-                >Dhiphos</span
-              ></a
-            >
-            <p>Intelligence meets industry.</p>
-          </div>
-          <div class="footer-column">
-            <p>Capabilities</p>
-            <a href="manufacturing-systems.html">Manufacturing Systems</a>
-            <a href="ai-adoption.html">AI Engineering</a>
-            <a href="sap-dm-migration.html">SAP modernization</a>
-          </div>
-          <div class="footer-column">
-            <p>Dhiphos</p>
-            <a href="technology.html">Technology</a>
-            <a href="company.html">Company</a>
-            <a href="company.html#experience">Engineering experience</a>
-          </div>
-          <div class="footer-column">
-            <p>Contact</p>
-            <a href="contact.html">Contact us</a>
-            <a href="mailto:info@dhiphos.com">info@dhiphos.com</a>
-            <a href="https://www.linkedin.com/company/dhiphos">LinkedIn</a>
-          </div>
+        <div class="footer-main">
+          <a class="wordmark" href="index.html" aria-label="Dhiphos home"
+            ><img src="assets/img/logo-dark.svg?v=polished-silver" alt="" width="36" height="36" /><span
+              >Dhiphos</span
+            ></a
+          >
+          <a href="company.html">Company</a><a href="contact.html">Contact</a
+          ><a href="mailto:info@dhiphos.com">info@dhiphos.com</a
+          ><a href="https://www.linkedin.com/company/dhiphos">LinkedIn</a>
         </div>
         <div class="footer-legal">
           <span>© <span id="year">2026</span> Dhiphos Private Limited · Bengaluru, India</span
-          ><a href="privacy.html">Privacy</a><a href="privacy.html#h-collect" data-consent-open>Cookie preferences</a>
+          ><small>Industrial scenes are AI-generated illustrations.</small> <a href="privacy.html">Privacy</a
+          ><a href="privacy.html#h-collect" data-consent-open>Cookie preferences</a>
         </div>
       </div>
     </footer>

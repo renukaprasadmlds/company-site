@@ -2,7 +2,11 @@
 
 Review baseline: `8faaad3`, 4 December 2026. The [photography register](ASSET_REGISTER.csv) uses all eleven IDs from the owner’s handoff and three additional IDs for the existing welding, privacy and 404 images. It is the file-level record of source, editorial intent, rights, credit, generation prompt, master and export dimensions, exact file sizes, editing history, and alternative text.
 
-## Positioning revision
+## Current website
+
+See the [active image register](FINAL-IMAGES.md) for the six public photographs, their final placements and rights records. The sections below document earlier revisions.
+
+## Earlier positioning revision
 
 The revised homepage uses the factory panorama and component identification scanner. Manufacturing Systems uses the welding cell. AI Engineering uses the component and drawing, and Technology uses the simulated cell and the gearbox verification station. The component discussion appears on Company. Contact and the SAP pilot use the cell-side operator station. Privacy and the custom error page retain their ambient images.
 

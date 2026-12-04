@@ -29,14 +29,13 @@ h2 + .detail-row, .section-intro + .detail-row { margin-top: 2.2rem; }
 .project-facts dt { color: var(--ink); }
 .project-facts dd { margin-top: .6rem; color: var(--muted); }
 .band-inner { display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding-block: clamp(2.8rem, 4.8vw, 4.8rem); }
-.band-inner p { max-width: 62ch; margin-top: .85rem; color: var(--on-dark-muted); }
-.band-inner .button { flex: none; background: var(--page); color: var(--graphite); }
-.band-inner .button:hover { background: var(--panel); color: var(--accent); }
+.contact-band { border-block-start: 1px solid var(--line); background: var(--page); }
+.band-inner p { max-width: 62ch; margin-top: .65rem; color: var(--muted); }
+.band-inner .button { flex: none; }
 
-.contact-layout { align-items: start; grid-template-areas: "copy form" "photo form"; row-gap: 2rem; }
+.contact-layout { align-items: start; grid-template-areas: "copy form"; }
 .contact-copy { grid-area: copy; }
 .contact-form { grid-area: form; }
-.contact-layout .site-photo { grid-area: photo; }
 .conversation-note { margin-top: .9rem; color: var(--muted); max-width: 52ch; }
 .contact-copy h1 { max-width: 14ch; }
 .direct-contact { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
@@ -58,8 +57,7 @@ h2 + .detail-row, .section-intro + .detail-row { margin-top: 2.2rem; }
 .inquiry .button { margin-top: 1.15rem; }
 #inquiry-status:not(:empty) { margin-top: 1rem; }
 .privacy-copy { width: min(100%, 56rem); margin: auto; padding: var(--space) var(--gutter); }
-.privacy-intro { display: grid; grid-template-columns: minmax(0,1fr) minmax(8rem,.55fr); gap: 2rem; align-items: center; padding-bottom: 1.8rem; border-bottom: 2px solid var(--graphite); }
-.archive-photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.privacy-intro { padding-bottom: 1.8rem; border-bottom: 2px solid var(--graphite); }
 .updated { color: var(--muted); margin-top: .9rem; }
 .privacy-copy .block { margin-top: 2.4rem; }
 .privacy-copy .entry { margin-top: 1.2rem; }
@@ -75,18 +73,20 @@ h2 + .detail-row, .section-intro + .detail-row { margin-top: 2.2rem; }
 .consent-actions .btn { min-height: 2.65rem; padding: .42rem .82rem; background: white; border: 1px solid var(--control); color: var(--ink); }
 .consent-actions .btn:hover { background: var(--panel); }
 @media (max-width: 48rem) {
-  .contact-layout { grid-template-areas: "copy" "form" "photo"; }
+  .contact-layout { grid-template-areas: "copy" "form"; }
   .detail-row { grid-template-columns: minmax(0, 1fr); }
   .detail-row { gap: .7rem; }
   .band-inner { flex-direction: column; align-items: start; gap: 1.2rem; }
 }
 @media (max-width: 35rem) {
-  .field-grid, .privacy-intro { grid-template-columns: 1fr; }
-  .privacy-intro { gap: 1.1rem; }
-  .archive-photo { aspect-ratio: 3 / 1; }
+  .field-grid { grid-template-columns: 1fr; }
   .consent { right: .6rem; bottom: .6rem; width: calc(100% - 1.2rem); }
 }
 @media (forced-colors: active) {
   .field select { appearance: auto; }
   .button, .nav-contact, .btn { border-color: ButtonText; }
 }
+.error-page { display: flex; flex-direction: column; min-height: 100svh; }
+.error-page main { display: flex; flex: 1; }
+.missing-page { display: grid; align-content: center; min-height: 24rem; width: 100%; }
+.missing-page h1 { max-width: 18ch; }

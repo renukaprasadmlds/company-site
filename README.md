@@ -20,8 +20,8 @@ These three HTML documents use immediate redirects and fallback links for static
 
 ## Implementation and provenance
 
-The shared navigation and footer are included in each content page for script-free access. Shared styles are in `assets/css/`. The Technology page’s architecture illustration uses semantic HTML and responsive CSS. Former illustrations are retained as historical assets. The logo variants, typography, palette and image sources are documented in the [asset manifest](docs/ASSET-MANIFEST.md) and [image register](docs/ASSET_REGISTER.csv).
+The shared navigation and footer are included in each content page for script-free access. Shared styles are in `assets/css/`. Technology explains the proposed inspection workflow in text. The logo variants, typography, palette and image sources are documented in the [asset manifest](docs/ASSET-MANIFEST.md) and [current image register](docs/FINAL-IMAGES.md).
 
-The [technical source audit](docs/TECHNICAL-SOURCES.md) documents vendor references. The [previous redesign and deployment notes](docs/INDUSTRIAL-REDESIGN.md) and [earlier QA record](docs/REVIEW-QA.md) describe the December redesign before this positioning revision.
+The [final refinement review](docs/FINAL-REVIEW.md) records this branch’s checks and approval items. The [technical source audit](docs/TECHNICAL-SOURCES.md) documents vendor references. The [previous redesign and deployment notes](docs/INDUSTRIAL-REDESIGN.md) and [earlier QA record](docs/REVIEW-QA.md) describe the December redesign before this positioning revision.
 
 GitHub Pages serves the repository root at dhiphos.com. Preserve `CNAME`, `.nojekyll` and the production-domain restriction in the analytics script. The publishing repository is `renukaprasadmlds/company-site`. Verify its Pages branch before releasing an approved revision.

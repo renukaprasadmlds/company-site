@@ -24,8 +24,11 @@
       content="Explore our technology direction for industrial connectivity, manufacturing context, Physical AI and authorized actions on the shop floor."
     />
     <meta property="og:url" content="https://dhiphos.com/technology.html" />
-    <meta property="og:image" content="https://dhiphos.com/assets/img/cell-simulation.webp" />
-    <meta property="og:image:alt" content="Illustrative view of a physical manufacturing cell and its simulation." />
+    <meta property="og:image" content="https://dhiphos.com/assets/img/industrial-intelligence-inspection.webp" />
+    <meta
+      property="og:image:alt"
+      content="Illustration. A fixed inspection camera above a machined part, with an edge computer beside the fixture."
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preload" href="assets/fonts/geist-sans.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="assets/css/styles.css" />
@@ -54,31 +57,32 @@
       </div>
     </header>
     <main id="main" tabindex="-1">
-      <header class="chapter-hero">
+      <header class="chapter-hero technology-hero">
         <div class="frame split-layout">
           <div>
             <p class="eyebrow">Our technology direction</p>
             <h1>Industrial intelligence</h1>
             <p class="intro-copy">
-              How could software connect what a machine observes with what the plant needs to do next? We are exploring
-              that question through manufacturing context, machine perception and operational execution.
+              We are exploring how manufacturing systems and machine observations could help plant teams decide when an
+              operation needs attention.
             </p>
             <div class="hero-actions">
               <a class="button primary" href="#fabric">Explore the approach</a>
-              <a class="button secondary" href="#physical-ai">Explore Physical AI</a>
             </div>
           </div>
-          <picture class="editorial-photo">
-            <img
-              src="assets/img/cell-simulation.webp"
-              srcset="assets/img/cell-simulation-small.webp 640w, assets/img/cell-simulation.webp 1280w"
-              sizes="(max-width: 48rem) 92vw, (max-width: 94rem) 48vw, 44rem"
-              width="1280"
-              height="720"
-              alt="A monitor shows a simulated robot and fixture alongside the corresponding guarded cell."
+          <picture class="editorial-photo supplied-photo"
+            ><img
+              src="assets/img/industrial-intelligence-inspection.webp"
+              srcset="
+                assets/img/industrial-intelligence-inspection-small.webp 420w,
+                assets/img/industrial-intelligence-inspection.webp       782w
+              "
+              sizes="(max-width: 48rem) 92vw, (max-width: 94rem) 44vw, 42rem"
+              width="782"
+              height="508"
+              alt="A fixed inspection camera above a machined part, with an edge computer beside the fixture."
               fetchpriority="high"
-            />
-          </picture>
+          /></picture>
         </div>
       </header>
       <section class="section-space" id="fabric">
@@ -88,116 +92,73 @@
               <p class="eyebrow">A proposed approach</p>
               <h2>Connecting business intent to physical action.</h2>
             </div>
-            <div class="heading-aside">
-              <p>
-                Consider a quality hold. A camera can flag a possible defect, but the plant still needs to identify the
-                part, determine who can act and record the outcome. This diagram illustrates one possible workflow.
-              </p>
-            </div>
           </header>
-          <figure class="plant-flow" aria-label="Proposed flow from the production order to a confirmed plant action">
-            <ol>
-              <li>
-                <h3>Enterprise systems</h3>
-                <p>The planning system releases an order with a part number, operation and quality requirement.</p>
-              </li>
-              <li>
-                <h3>Manufacturing context</h3>
-                <p>
-                  The execution system links the order to a cell and matches the inspection result to the correct part.
-                </p>
-              </li>
-              <li>
-                <h3>Plant action</h3>
-                <p>
-                  A quality lead reviews the evidence. If a hold is approved, the execution system records it and
-                  returns a confirmation.
-                </p>
-              </li>
-            </ol>
-            <p class="flow-return">
-              The confirmed result goes back to the order record. Machine controllers retain motion control, and
-              independent safety systems enforce interlocks.
-            </p>
-          </figure>
+          <div class="focus-grid">
+            <article>
+              <h3>Enterprise systems</h3>
+              <p>The order sets out what to make, which operation to run and which quality requirement applies.</p>
+            </article>
+            <article>
+              <h3>Manufacturing context</h3>
+              <p>
+                The execution system links that order to a specific part, machine and operation. A reading can then be
+                interpreted against the right requirement.
+              </p>
+            </article>
+            <article>
+              <h3>Authorized action</h3>
+              <p>
+                A designated person reviews the evidence and records a decision in the execution system. Machine
+                controllers and independent safety interlocks retain their roles.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
       <section class="section-space practice-section" id="physical-ai">
-        <div class="frame">
-          <div class="split-layout">
-            <picture class="editorial-photo">
-              <img
-                src="assets/img/process-verification.webp"
-                srcset="assets/img/process-verification-small.webp 480w, assets/img/process-verification.webp 1000w"
-                sizes="(max-width: 48rem) 92vw, (max-width: 94rem) 48vw, 44rem"
-                width="1000"
-                height="750"
-                alt="An overhead camera views a gearbox while a torque tool lines up with a cover fastener."
-                loading="lazy"
-              />
-            </picture>
-            <div>
-              <p class="eyebrow">Physical AI · Technology exploration</p>
-              <h2>What can a machine observation tell us?</h2>
-              <p class="section-intro">
-                At an assembly station, a camera might show that a tool reached a fastener. It takes the product
-                revision and the tool’s torque record to check whether the operation met its specification.
-              </p>
-              <p class="reading-copy">
-                We are interested in how perception, machine interfaces and simulation could support checks like this. A
-                simulation tool such as NVIDIA Isaac Sim could help a team examine camera placement before a trial. The
-                cell and simulation imagery here illustrates the idea.
-              </p>
-            </div>
+        <div class="frame section-heading">
+          <div>
+            <p class="eyebrow">Physical AI exploration</p>
+            <h2>From a camera observation to a quality decision.</h2>
+          </div>
+          <div class="heading-aside">
+            <p>
+              Consider a fixed camera inspecting a machined housing. A mark on the surface could be a defect or simply a
+              reflection. The image alone cannot settle the question.
+            </p>
+            <p>
+              In this proposed workflow, the inspector checks the component identity and applicable quality requirement,
+              reviews the image and records whether to release the part or hold it for another inspection.
+            </p>
           </div>
         </div>
       </section>
       <section class="contact-band">
         <div class="frame band-inner">
           <div>
-            <h2>Have a question worth testing on one line?</h2>
-            <p>
-              A technology collaboration starts with one use case, the existing equipment and a result the plant team
-              can check.
-            </p>
+            <h2>Collaborate with us.</h2>
+            <p>Describe one question a line team could test, the evidence available and who would review it.</p>
           </div>
-          <a class="button primary" href="contact.html?interest=collaboration">Contact us</a>
+          <a class="button primary" href="contact.html?interest=collaboration">Discuss a collaboration</a>
         </div>
       </section>
     </main>
     <footer class="site-footer">
       <div class="frame">
-        <div class="footer-directory">
-          <div>
-            <a class="wordmark" href="index.html" aria-label="Dhiphos home"
-              ><img src="assets/img/logo-dark.svg?v=polished-silver" alt="" width="34" height="34" /><span
-                >Dhiphos</span
-              ></a
-            >
-            <p>Intelligence meets industry.</p>
-          </div>
-          <div class="footer-column">
-            <p>Capabilities</p>
-            <a href="manufacturing-systems.html">Manufacturing Systems</a>
-            <a href="ai-adoption.html">AI Engineering</a>
-            <a href="sap-dm-migration.html">SAP modernization</a>
-          </div>
-          <div class="footer-column">
-            <p>Dhiphos</p>
-            <a href="technology.html">Technology</a>
-            <a href="company.html">Company</a>
-            <a href="company.html#experience">Engineering experience</a>
-          </div>
-          <div class="footer-column">
-            <p>Contact</p>
-            <a href="contact.html">Contact us</a>
-            <a href="mailto:info@dhiphos.com">info@dhiphos.com</a>
-            <a href="https://www.linkedin.com/company/dhiphos">LinkedIn</a>
-          </div>
+        <div class="footer-main">
+          <a class="wordmark" href="index.html" aria-label="Dhiphos home"
+            ><img src="assets/img/logo-dark.svg?v=polished-silver" alt="" width="36" height="36" /><span
+              >Dhiphos</span
+            ></a
+          >
+          <a href="company.html">Company</a><a href="contact.html">Contact</a
+          ><a href="mailto:info@dhiphos.com">info@dhiphos.com</a
+          ><a href="https://www.linkedin.com/company/dhiphos">LinkedIn</a>
         </div>
         <div class="footer-legal">
           <span>© <span id="year">2026</span> Dhiphos Private Limited · Bengaluru, India</span
-          ><a href="privacy.html">Privacy</a><a href="privacy.html#h-collect" data-consent-open>Cookie preferences</a>
+          ><small>Industrial scenes are AI-generated illustrations.</small> <a href="privacy.html">Privacy</a
+          ><a href="privacy.html#h-collect" data-consent-open>Cookie preferences</a>
         </div>
       </div>
     </footer>
