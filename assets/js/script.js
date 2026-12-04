@@ -9,7 +9,8 @@
       ["#migration", "sap-dm-migration.html#migration"],
       ["#engage", "sap-dm-migration.html#engage"],
       ["#layers", "sap-dm-migration.html#layers"],
-      ["#work", "work.html"],
+      ["#work", "company.html#experience"],
+      ["#featured-work", "company.html#experience"],
       ["#contact", "contact.html"]
     ]);
     function followOldBookmark() {
@@ -44,56 +45,17 @@
     if (event.target.closest("a")) setMenu(false);
   });
 
-  const applications = document.querySelector("[data-applications]");
-  if (applications) {
-    const panels = Array.from(applications.querySelectorAll(".application-panel"));
-    const tabs = document.createElement("div");
-    tabs.className = "application-tabs";
-    tabs.setAttribute("role", "tablist");
-    tabs.setAttribute("aria-label", "Industrial applications");
-    tabs.setAttribute("aria-orientation", "vertical");
-    const buttons = panels.map(function (panel, index) {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.id = panel.id + "-tab";
-      button.textContent = panel.querySelector("h3").textContent;
-      button.setAttribute("role", "tab");
-      button.setAttribute("aria-controls", panel.id);
-      panel.setAttribute("role", "tabpanel");
-      panel.setAttribute("aria-labelledby", button.id);
-      panel.tabIndex = 0;
-      button.addEventListener("click", () => selectApplication(index));
-      button.addEventListener("keydown", function (event) {
-        const last = panels.length - 1;
-        const next = { ArrowDown: (index + 1) % panels.length, ArrowUp: (index + last) % panels.length, Home: 0, End: last }[event.key];
-        if (next === undefined) return;
-        event.preventDefault();
-        selectApplication(next);
-        buttons[next].focus();
-      });
-      tabs.append(button);
-      return button;
-    });
-    function selectApplication(index) {
-      buttons.forEach(function (button, position) {
-        const selected = position === index;
-        button.setAttribute("aria-selected", String(selected));
-        button.tabIndex = selected ? 0 : -1;
-        panels[position].hidden = !selected;
-      });
-    }
-    applications.prepend(tabs);
-    applications.classList.add("is-enhanced");
-    selectApplication(0);
-  }
-
   const form = document.getElementById("inquiry");
   if (!form) return;
-  const partner = form.hasAttribute("data-partner");
   const interest = form.elements.namedItem("interest");
   const requested = new URLSearchParams(location.search).get("interest");
-  if (interest && Array.from(interest.options).some(option => option.value === requested)) {
-    interest.value = requested;
+  const previousTopics = new Map([
+    ["agents", "ai"], ["factory", "ai"], ["tuning", "ai"], ["rlhf", "ai"],
+    ["connectivity", "manufacturing"], ["both", "exploring"]
+  ]);
+  const topicValue = previousTopics.get(requested) || requested;
+  if (Array.from(interest.options).some(option => option.value === topicValue)) {
+    interest.value = topicValue;
   }
   form.hidden = false;
 
@@ -107,14 +69,11 @@
         return;
       }
     }
-    const topic = partner ? "Design partner collaboration" : interest.selectedOptions[0].textContent;
+    const topic = interest.selectedOptions[0].textContent;
     const subject = "Dhiphos inquiry — " + topic + " — " + field("company");
     const body = ["Hello Dhiphos team,", "", "Name: " + field("name"), "Work email: " + field("email"),
       "Company: " + field("company"), "Primary interest: " + topic];
-    const details = partner
-      ? [["Role", "role"], ["Manufacturing industry", "industry"], ["Problem or use case", "message"],
-        ["Relevant systems", "stack"], ["Desired outcome", "outcome"]]
-      : [["Current systems", "stack"], ["Project details", "message"]];
+    const details = [["Current systems", "stack"], ["Project details", "message"]];
     for (const [label, name] of details) {
       if (field(name)) body.push("", label + ": " + field(name));
     }

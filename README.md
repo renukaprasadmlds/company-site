@@ -1,37 +1,27 @@
 # Dhiphos website
 
-Dhiphos Private Limited is an industrial technology company based in Bengaluru, India. This website introduces its Manufacturing Systems and Applied AI engineering services, Physical AI research direction and proposed Industrial Execution Fabric architecture.
+Dhiphos Private Limited is a founder-led industrial technology company in Bengaluru. The website presents Manufacturing Systems and AI Engineering as current engineering capabilities. Technology describes the company’s exploration of industrial intelligence.
 
-## Review locally
+## Local review
 
-From the repository root, start the static server.
+From the repository root, run `python -m http.server 57342 --bind 127.0.0.1` and open [the local site](http://127.0.0.1:57342/). The website serves static HTML, CSS, JavaScript, images and fonts without a build step.
 
-```sh
-python -m http.server 57342 --bind 127.0.0.1
-```
+## Pages and incoming links
 
-Open [the local review site](http://127.0.0.1:57342/). All pages, fonts, images and diagrams are served from the checkout. There is no build step. The redesign is on `redesign/industrial-technology` and requires owner approval for publication.
+The primary navigation contains Manufacturing Systems, AI Engineering, Technology, Company and Contact. SAP modernization retains its dedicated service page. AI Engineering retains `ai-adoption.html`. The homepage and `index.html` share the root canonical URL.
 
-## Site and editorial handover
+| Former page | Current destination |
+| --- | --- |
+| `physical-ai.html` | `technology.html#physical-ai` |
+| `work.html` | `company.html#experience` |
+| `design-partners.html` | `contact.html?interest=collaboration#collaboration` |
 
-- [Design decisions, route map and release instructions](docs/INDUSTRIAL-REDESIGN.md)
-- [Verification results and review artifacts](docs/REVIEW-QA.md)
-- [Photography and diagram manifest](docs/ASSET-MANIFEST.md)
-- [Editable image asset register](docs/ASSET_REGISTER.csv)
-- [Technical sources and external link checks](docs/TECHNICAL-SOURCES.md)
+These three HTML documents use immediate redirects and fallback links for static GitHub Pages hosting. The sitemap lists the eight canonical content pages. The contact form supports old interest values and opens a draft in the visitor’s email app. The email address is visible for visitors using webmail or browsing without JavaScript.
 
-The homepage links to Technology, Manufacturing Systems, Applied AI, Physical AI, Selected Work, Company and Contact. SAP modernization retains its original service page. A separate Design Partner Programme invites exploratory projects. Each page contains its own semantic navigation and footer to support visitors with scripting disabled.
+## Implementation and provenance
 
-## Implementation
+The shared navigation and footer are included in each content page for script-free access. Shared styles are in `assets/css/`. The Technology page’s architecture illustration uses semantic HTML and responsive CSS. Former illustrations are retained as historical assets. The logo variants, typography, palette and image sources are documented in the [asset manifest](docs/ASSET-MANIFEST.md) and [image register](docs/ASSET_REGISTER.csv).
 
-The HTML uses shared CSS tokens in `assets/css/styles.css`, layout and form rules in `assets/css/components.css`, and responsive diagram rules in `assets/css/illustrations.css`. The five editable diagrams are in `assets/img/diagrams/industrial/`. Update navigation and footer links on every HTML page when the directory changes.
+The [technical source audit](docs/TECHNICAL-SOURCES.md) documents vendor references. The [previous redesign and deployment notes](docs/INDUSTRIAL-REDESIGN.md) and [earlier QA record](docs/REVIEW-QA.md) describe the December redesign before this positioning revision.
 
-The approved wordmark uses Barlow Semi Condensed capitals. Headings use the same family, body text uses Geist and technical labels use Geist Mono. The website uses one light theme with graphite and steel-blue details. The existing header mark, footer mark, favicons and font files retain their production artwork.
-
-The commercial inquiry accepts the existing `interest` query parameter. Both inquiry routes prepare drafts addressed to `info@dhiphos.com`. Visitors review and send the message through their email app. Both routes also provide a direct email link. The existing analytics script runs on the production hostnames, and the cookie controls use the existing consent implementation.
-
-## Hosting
-
-GitHub Pages serves the repository root. Preserve `CNAME` and `.nojekyll` when releasing. The implementation notes identify the publishing repository and branch and explain how to verify and roll back a release. The prior discovery documents in `docs/` are historical project records.
-
-Copyright © Dhiphos. All rights reserved.
+GitHub Pages serves the repository root at dhiphos.com. Preserve `CNAME`, `.nojekyll` and the production-domain restriction in the analytics script. The publishing repository is `renukaprasadmlds/company-site`. Verify its Pages branch before releasing an approved revision.

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
-  <title id="title">Industrial Execution Fabric</title>
+  <title id="title">Industrial software interfaces</title>
   <desc id="desc">Proposed architecture connecting enterprise applications, industrial intelligence, and physical equipment, while independent safety controls remain in place.</desc>
   <style>
     @font-face { font-family: "Barlow Semi Condensed"; src: url("../../../fonts/barlow-semi-condensed-semibold.woff2") format("woff2"); font-weight: 600; }
@@ -15,8 +15,8 @@
   </defs>
   <g id="schematic">
     <rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
-    <text x="32" y="42" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="32" font-weight="600" fill="#252728" text-anchor="start">Industrial Execution Fabric</text>
-    <text x="32" y="69" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5a60" text-anchor="start">Technology vision — proposed architecture.</text>
+    <text x="32" y="42" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="32" font-weight="600" fill="#252728" text-anchor="start">Industrial software interfaces</text>
+    <text x="32" y="69" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="400" fill="#4e5a60" text-anchor="start">Illustrative architecture for a production workflow.</text>
     <rect x="150" y="95" width="700" height="88" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
     <text x="500.0" y="126" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Enterprise systems</text>
     <text x="500.0" y="151" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">ERP · MES / MOM · QMS · PLM · EAM</text>
@@ -24,7 +24,7 @@
     <text x="485" y="207" font-family="Geist, Arial, sans-serif" font-size="14" fill="#4e5a60" text-anchor="end">Orders and requirements</text>
     <text x="515" y="207" font-family="Geist, Arial, sans-serif" font-size="14" fill="#4e5a60">Confirmed transactions</text>
     <rect x="70" y="222" width="860" height="219" rx="2" fill="#f1f4f5" stroke="#355564" stroke-width="1.5"/>
-    <text x="500" y="253" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Industrial Execution Fabric</text>
+    <text x="500" y="253" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Industrial software interfaces</text>
     <rect x="88" y="269" width="268" height="67" rx="2" fill="#ffffff" stroke="#69777d" stroke-width="1.5"/>
     <text x="222.0" y="300" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-size="22" font-weight="600" fill="#252728" text-anchor="middle">Manufacturing context</text>
     <text x="222.0" y="325" font-family="Geist, Arial, sans-serif" font-size="15" font-weight="400" fill="#4e5a60" text-anchor="middle">Orders · Assets · Operations</text>

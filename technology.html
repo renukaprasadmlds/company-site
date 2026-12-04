@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Technology direction and Industrial Execution Fabric | Dhiphos</title>
+    <title>Industrial intelligence | Technology at Dhiphos</title>
     <meta
       name="description"
-      content="Explore a proposed architecture for connecting manufacturing context, industrial intelligence and governed execution on the shop floor."
+      content="Explore our technology direction for industrial connectivity, manufacturing context, Physical AI and authorized actions on the shop floor."
     />
     <meta name="color-scheme" content="only light" />
     <meta name="theme-color" content="#ffffff" />
@@ -18,19 +18,18 @@
     <link rel="canonical" href="https://dhiphos.com/technology.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Dhiphos" />
-    <meta property="og:title" content="Technology direction and Industrial Execution Fabric | Dhiphos" />
+    <meta property="og:title" content="Industrial intelligence | Technology at Dhiphos" />
     <meta
       property="og:description"
-      content="Explore a proposed architecture for connecting manufacturing context, industrial intelligence and governed execution on the shop floor."
+      content="Explore our technology direction for industrial connectivity, manufacturing context, Physical AI and authorized actions on the shop floor."
     />
     <meta property="og:url" content="https://dhiphos.com/technology.html" />
     <meta property="og:image" content="https://dhiphos.com/assets/img/cell-simulation.webp" />
-    <meta property="og:image:alt" content="A manufacturing cell and its corresponding engineering simulation" />
+    <meta property="og:image:alt" content="Illustrative view of a physical manufacturing cell and its simulation." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preload" href="assets/fonts/geist-sans.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <link rel="stylesheet" href="assets/css/components.css" />
-    <link rel="stylesheet" href="assets/css/illustrations.css" />
     <script src="assets/js/analytics.js"></script>
     <script src="assets/js/consent.js" defer></script>
     <script src="assets/js/script.js" defer></script>
@@ -46,13 +45,11 @@
         >
         <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
         <nav id="primary-nav" aria-label="Primary navigation">
-          <a href="technology.html" aria-current="page">Technology</a>
           <a href="manufacturing-systems.html">Manufacturing Systems</a>
-          <a href="ai-adoption.html">Applied AI</a>
-          <a href="physical-ai.html">Physical AI</a>
-          <a href="work.html">Selected Work</a>
+          <a href="ai-adoption.html">AI Engineering</a>
+          <a href="technology.html" aria-current="page">Technology</a>
           <a href="company.html">Company</a>
-          <a href="contact.html" class="nav-contact">Work with us</a>
+          <a href="contact.html" class="nav-contact">Contact</a>
         </nav>
       </div>
     </header>
@@ -60,15 +57,15 @@
       <header class="chapter-hero">
         <div class="frame split-layout">
           <div>
-            <p class="eyebrow">Technology direction</p>
-            <h1>Software infrastructure for intelligent manufacturing.</h1>
+            <p class="eyebrow">Our technology direction</p>
+            <h1>Industrial intelligence</h1>
             <p class="intro-copy">
-              A controller sees machine state. A planning system sees an order. Our proposed architecture would connect
-              the machine state to the order so the plant could authorize an action and trace the result.
+              How could software connect what a machine observes with what the plant needs to do next? We are exploring
+              that question through manufacturing context, machine perception and operational execution.
             </p>
             <div class="hero-actions">
-              <a class="button primary" href="#fabric">Explore the architecture</a>
-              <a class="button secondary" href="design-partners.html">Discuss a pilot</a>
+              <a class="button primary" href="#fabric">Explore the approach</a>
+              <a class="button secondary" href="#physical-ai">Explore Physical AI</a>
             </div>
           </div>
           <picture class="editorial-photo">
@@ -84,217 +81,87 @@
           </picture>
         </div>
       </header>
-      <section id="fabric" class="section-space">
+      <section class="section-space" id="fabric">
         <div class="frame">
           <header class="section-heading">
             <div>
-              <p class="eyebrow">Industrial Execution Fabric</p>
-              <h2>A shared context for decisions on the line.</h2>
+              <p class="eyebrow">A proposed approach</p>
+              <h2>Connecting business intent to physical action.</h2>
             </div>
             <div class="heading-aside">
               <p>
-                The Industrial Execution Fabric is our working concept for software between enterprise applications and
-                physical operations. It would use the interfaces already available in a plant. For example, a plant
-                could send an order to a cell and receive the inspection result against that same order.
+                Consider a quality hold. A camera can flag a possible defect, but the plant still needs to identify the
+                part, determine who can act and record the outcome. This diagram illustrates one possible workflow.
               </p>
             </div>
           </header>
-          <figure
-            class="industrial-figure fabric-map"
-            aria-label="Proposed Industrial Execution Fabric connecting enterprise and physical systems through governed requests and verified results"
-          >
-            <div class="diagram-wide">
-              <svg
-                viewBox="0 0 1000 650"
-                role="img"
-                aria-label="Proposed architecture. Enterprise systems exchange orders and confirmed results with the Fabric. Its context, capabilities, intelligence, orchestration, authorization and evidence layers connect to AI services and industrial equipment through two-way interfaces. Safety controllers remain independent."
-              >
-                <use href="assets/img/diagrams/industrial/03-industrial-execution-fabric.svg#schematic" />
-              </svg>
-            </div>
-            <div class="diagram-narrow">
-              <div class="fabric-tier">
-                <strong>Enterprise systems</strong>
-                <ul class="fabric-inventory" aria-label="Enterprise participants">
-                  <li>ERP</li>
-                  <li>MES / MOM</li>
-                  <li>QMS</li>
-                  <li>PLM</li>
-                  <li>EAM</li>
-                </ul>
-              </div>
-              <div class="fabric-exchange">
-                <span><b aria-hidden="true">↓</b> Orders and requirements</span>
-                <span><b aria-hidden="true">↑</b> Confirmed transactions</span>
-              </div>
-              <div class="fabric-core">
-                <p class="diagram-overline">Technology vision — proposed architecture.</p>
-                <strong>Industrial Execution Fabric</strong>
-                <dl class="fabric-functions">
-                  <div>
-                    <dt>Manufacturing context</dt>
-                    <dd>Part, order, operation and applicable rules.</dd>
-                  </div>
-                  <div>
-                    <dt>Industrial capabilities</dt>
-                    <dd>Named operations exposed by people, software and equipment.</dd>
-                  </div>
-                  <div>
-                    <dt>Intelligence integration</dt>
-                    <dd>Observations and recommendations from models and services.</dd>
-                  </div>
-                  <div>
-                    <dt>Decision orchestration</dt>
-                    <dd>Evaluate a request against the active production state.</dd>
-                  </div>
-                  <div>
-                    <dt>Governed execution</dt>
-                    <dd>Check authority and dispatch the permitted transaction.</dd>
-                  </div>
-                  <div>
-                    <dt>Industrial connectivity</dt>
-                    <dd>Exchange signals and requests through existing interfaces.</dd>
-                  </div>
-                  <div>
-                    <dt>Operational evidence</dt>
-                    <dd>Record what was requested, authorized and confirmed.</dd>
-                  </div>
-                </dl>
-              </div>
-              <div class="fabric-exchange">
-                <span><b aria-hidden="true">↓</b> Permitted requests</span>
-                <span><b aria-hidden="true">↑</b> Observations and results</span>
-              </div>
-              <div class="fabric-tier">
-                <strong>Physical AI and industrial automation</strong>
-                <ul class="fabric-inventory" aria-label="Physical and computational participants">
-                  <li>AI models and agents</li>
-                  <li>Computer vision</li>
-                  <li>Digital twins</li>
-                  <li>Intelligent robots</li>
-                  <li>PLCs and machine controllers</li>
-                  <li>Sensors and industrial equipment</li>
-                </ul>
-              </div>
-              <p class="fabric-boundary">
-                Machine controllers run deterministic control loops. Independent safety systems enforce interlocks at
-                the equipment.
-              </p>
-            </div>
-            <a class="diagram-link" href="assets/img/diagrams/industrial/03-industrial-execution-fabric.svg"
-              >View the full architecture (SVG)</a
-            >
+          <figure class="plant-flow" aria-label="Proposed flow from the production order to a confirmed plant action">
+            <ol>
+              <li>
+                <h3>Enterprise systems</h3>
+                <p>The planning system releases an order with a part number, operation and quality requirement.</p>
+              </li>
+              <li>
+                <h3>Manufacturing context</h3>
+                <p>
+                  The execution system links the order to a cell and matches the inspection result to the correct part.
+                </p>
+              </li>
+              <li>
+                <h3>Plant action</h3>
+                <p>
+                  A quality lead reviews the evidence. If a hold is approved, the execution system records it and
+                  returns a confirmation.
+                </p>
+              </li>
+            </ol>
+            <p class="flow-return">
+              The confirmed result goes back to the order record. Machine controllers retain motion control, and
+              independent safety systems enforce interlocks.
+            </p>
           </figure>
         </div>
       </section>
-      <section class="section-space practice-section">
-        <div class="frame">
-          <header class="section-heading">
-            <div>
-              <p class="eyebrow">Architecture principles</p>
-              <h2>What a manufacturing decision depends on.</h2>
-            </div>
-            <div class="heading-aside">
-              <p>
-                An order number and a sensor reading are useful on their own. Together with the operation, material and
-                applicable rule, they can support a specific decision.
-              </p>
-            </div>
-          </header>
-          <article class="detail-row">
-            <h3>Manufacturing context</h3>
-            <div>
-              <p>
-                Relate an equipment state to its plant, order, material lot or serial number, operation, recipe and
-                quality requirements. Two identical readings can mean different things at different stages of a job.
-              </p>
-            </div>
-          </article>
-          <article class="detail-row">
-            <h3>Industrial capabilities</h3>
-            <div>
-              <p>
-                Describe what a system, machine or person can do in the language of the process. “Check availability” or
-                “request a hold” gives an application a clearer contract than a list of equipment tags.
-              </p>
-            </div>
-          </article>
-          <article class="detail-row">
-            <h3>Intelligence integration</h3>
-            <div>
-              <p>
-                Give vision models, prediction services, optimization algorithms and agents a defined input and result.
-                Record the source and uncertainty so a reviewer can judge the observation.
-              </p>
-            </div>
-          </article>
-          <article class="detail-row">
-            <h3>Governed execution</h3>
-            <div>
-              <p>
-                Evaluate the request against current plant state, permissions and process rules. The authorized
-                manufacturing system issues the transaction. Controllers and independent safety systems retain their
-                machine-level responsibilities.
-              </p>
-            </div>
-          </article>
-          <article class="detail-row">
-            <h3>Industrial interoperability</h3>
-            <div>
-              <p>
-                Use established interfaces across planning, execution and equipment. Keep local systems responsible for
-                the records and controls that they already own.
-              </p>
-            </div>
-          </article>
-          <article class="detail-row">
-            <h3>Operational evidence</h3>
-            <div>
-              <p>
-                Link the original observation, decision, authorization and confirmed result to the same job. Reconcile
-                missing or conflicting confirmations before reporting that work is complete.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-      <section class="section-space">
+      <section class="section-space practice-section" id="physical-ai">
         <div class="frame">
           <div class="split-layout">
-            <div>
-              <p class="eyebrow">Illustrative workflow</p>
-              <h2>From a suspected defect to a verified disposition.</h2>
-              <p class="section-intro">
-                A camera flags a possible surface defect. The proposed workflow links the image to the component’s
-                serial number, production order and inspection step. The applicable quality rule determines whether review is needed.
-              </p>
-              <p class="reading-copy">
-                A quality engineer checks the evidence and authorizes a hold. The execution system posts the transaction
-                and returns its reference. An absent confirmation leaves the request open for reconciliation.
-              </p>
-              <a class="text-link" href="physical-ai.html#lifecycle">Follow the observation-to-action lifecycle</a>
-            </div>
             <picture class="editorial-photo">
               <img
-                src="assets/img/quality-inspection.webp"
-                srcset="assets/img/quality-inspection-small.webp 480w, assets/img/quality-inspection.webp 1000w"
+                src="assets/img/process-verification.webp"
+                srcset="assets/img/process-verification-small.webp 480w, assets/img/process-verification.webp 1000w"
                 sizes="(max-width: 48rem) 92vw, (max-width: 94rem) 48vw, 44rem"
                 width="1000"
                 height="750"
-                alt="A ring-lit inspection camera faces the bore of a machined flange held by locating pins."
+                alt="An overhead camera views a gearbox while a torque tool lines up with a cover fastener."
                 loading="lazy"
               />
             </picture>
+            <div>
+              <p class="eyebrow">Physical AI · Technology exploration</p>
+              <h2>What can a machine observation tell us?</h2>
+              <p class="section-intro">
+                At an assembly station, a camera might show that a tool reached a fastener. It takes the product
+                revision and the tool’s torque record to check whether the operation met its specification.
+              </p>
+              <p class="reading-copy">
+                We are interested in how perception, machine interfaces and simulation could support checks like this. A
+                simulation tool such as NVIDIA Isaac Sim could help a team examine camera placement before a trial. The
+                cell and simulation imagery here illustrates the idea.
+              </p>
+            </div>
           </div>
         </div>
       </section>
       <section class="contact-band">
         <div class="frame band-inner">
           <div>
-            <h2>Which handoff needs better evidence?</h2>
-            <p>Bring an example from a line where the observation and the production record are hard to connect.</p>
+            <h2>Have a question worth testing on one line?</h2>
+            <p>
+              A technology collaboration starts with one use case, the existing equipment and a result the plant team
+              can check.
+            </p>
           </div>
-          <a class="button primary" href="design-partners.html">Discuss a design partnership</a>
+          <a class="button primary" href="contact.html?interest=collaboration">Contact us</a>
         </div>
       </section>
     </main>
@@ -310,24 +177,22 @@
             <p>Intelligence meets industry.</p>
           </div>
           <div class="footer-column">
-            <p>Technology</p>
-            <a href="technology.html">Technology direction</a
-            ><a href="technology.html#fabric">Industrial Execution Fabric</a>
-          </div>
-          <div class="footer-column">
             <p>Capabilities</p>
-            <a href="manufacturing-systems.html">Manufacturing Systems</a><a href="ai-adoption.html">Applied AI</a
-            ><a href="physical-ai.html">Physical AI</a><a href="sap-dm-migration.html">SAP modernization</a>
+            <a href="manufacturing-systems.html">Manufacturing Systems</a>
+            <a href="ai-adoption.html">AI Engineering</a>
+            <a href="sap-dm-migration.html">SAP modernization</a>
           </div>
           <div class="footer-column">
-            <p>Company</p>
-            <a href="company.html">About Dhiphos</a><a href="work.html">Selected Work</a
-            ><a href="design-partners.html">Design partners</a>
+            <p>Dhiphos</p>
+            <a href="technology.html">Technology</a>
+            <a href="company.html">Company</a>
+            <a href="company.html#experience">Engineering experience</a>
           </div>
           <div class="footer-column">
             <p>Contact</p>
-            <a href="contact.html">Work with us</a><a href="mailto:info@dhiphos.com">info@dhiphos.com</a
-            ><a href="https://www.linkedin.com/company/dhiphos">LinkedIn</a>
+            <a href="contact.html">Contact us</a>
+            <a href="mailto:info@dhiphos.com">info@dhiphos.com</a>
+            <a href="https://www.linkedin.com/company/dhiphos">LinkedIn</a>
           </div>
         </div>
         <div class="footer-legal">
