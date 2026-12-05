@@ -147,7 +147,6 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .front-heading { padding-bottom: clamp(1.9rem, 3.2vw, 3.2rem); }
 .front-heading h1 { font-size: clamp(3.2rem, 5.25vw, 5.25rem); max-width: none; line-height: 1.01; }
 .front-heading h1 span { display: block; color: var(--accent); }
-.front-lede { align-self: end; padding-bottom: .2rem; }
 .front-lede > p { color: var(--muted); max-width: 52ch; font-size: clamp(1.02rem, 1.18vw, 1.16rem); }
 .front-lede .hero-actions { margin-top: 1.2rem; }
 .eyebrow { text-transform: uppercase; letter-spacing: .085em; font-size: .75rem; }
@@ -172,8 +171,7 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .ink-section .primary { background: var(--page); color: var(--accent); }
 .ink-section .primary:hover { background: var(--panel); color: var(--accent-hover); }
 .ink-section :focus-visible { outline-color: var(--on-dark); }
-.vision-split { align-items: start; }
-.vision-split > div + div { border-left: 1px solid var(--control); padding-left: clamp(1.1rem, 2vw, 2.2rem); }
+.vision-split > h2 + div { border-left: 1px solid var(--control); padding-left: clamp(1.1rem, 2vw, 2.2rem); }
 .vision-split h3 { margin-bottom: .75rem; }
 .vision-split p + p, .vision-split .text-link { margin-top: .9rem; }
 .vision-split .text-link { display: inline-block; }
@@ -207,7 +205,7 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
   .front-lede .hero-actions { margin-top: 1.1rem; }
   .chapter-hero h1 { font-size: clamp(2.85rem,7.8vw,4.3rem); max-width: 20ch; }
   .section-heading h2 { max-width: 29ch; }
-  .vision-split > div + div { border: 0; padding-left: 0; }
+  .vision-split > h2 + div { border: 0; padding-left: 0; }
   .process-list, .focus-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 @media (max-width: 40rem) {
@@ -235,7 +233,7 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .service-pair li { padding-left: .2rem; margin-block: .25rem; }
 .service-pair li::marker { color: var(--accent); }
 
-.direction-feature { display: grid; grid-template-columns: 1.32fr .9fr; gap: clamp(2rem, 5vw, 6rem); align-items: center; }
+.direction-feature { display: grid; grid-template-columns: 1.32fr .9fr; column-gap: clamp(2rem, 5vw, 6rem); }
 .direction-feature h2 { font-size: clamp(3.2rem, 5.8vw, 5.8rem); line-height: .99; }
 .direction-feature h2 span { display: block; }
 .direction-feature h3 { max-width: 23ch; }
@@ -259,7 +257,10 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .footer-legal small { font-size: .8rem; }
 @media (max-width: 48rem) {
   .direction-feature, .ai-services, .capability-ledger .detail-row { grid-template-columns: minmax(0, 1fr); }
-  .direction-feature { gap: 2rem; }
   .company-opening h1 { max-width: 18ch; }
   .footer-legal small { flex-basis: 100%; }
 }
+
+/* The section label gets its own row above the heading and supporting copy. */
+.heading-pair { align-items: start; row-gap: 1.15rem; }
+.heading-pair > .eyebrow { grid-column: 1 / -1; margin-bottom: 0; }
