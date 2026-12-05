@@ -69,9 +69,10 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 }
 .primary, .nav-contact { background: var(--accent); color: white; }
 .primary:hover, .nav-contact:hover { background: var(--accent-hover); color: white; }
-.secondary, .menu-toggle { background: white; color: var(--ink); border-color: var(--control); }
-.secondary:hover, .menu-toggle:hover { border-color: var(--accent); color: var(--accent); background: var(--panel); }
-.menu-toggle { width: 2.9rem; height: 2.9rem; padding: 0; color: var(--accent); }
+.secondary { background: white; color: var(--ink); border-color: var(--control); }
+.secondary:hover { border-color: var(--accent); color: var(--accent); background: var(--panel); }
+.menu-toggle { width: 2.9rem; height: 2.9rem; padding: 0; border: 0; background: transparent; color: var(--accent); }
+.menu-toggle:hover { color: var(--accent-hover); }
 .menu-toggle .menu-close, .menu-toggle[aria-expanded="true"] .menu-bars { display: none; }
 .menu-toggle[aria-expanded="true"] .menu-close { display: inline; }
 .text-link { font-weight: 580; text-decoration-thickness: 1px; }
