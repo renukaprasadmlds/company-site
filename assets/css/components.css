@@ -5,7 +5,7 @@
   padding: clamp(1.3rem, 2.8vw, 2.75rem);
   background: var(--page);
   border: 1px solid var(--line);
-  border-top: 3px solid var(--graphite);
+  border-top: 3px solid var(--accent);
 }
 .technical-note h2, .inquiry h2 { font-size: clamp(1.85rem, 2.75vw, 2.9rem); }
 .technical-note dl { margin-block: 1.15rem; }

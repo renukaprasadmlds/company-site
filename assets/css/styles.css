@@ -71,6 +71,9 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .primary:hover, .nav-contact:hover { background: var(--accent-hover); color: white; }
 .secondary, .menu-toggle { background: white; color: var(--ink); border-color: var(--control); }
 .secondary:hover, .menu-toggle:hover { border-color: var(--accent); color: var(--accent); background: var(--panel); }
+.menu-toggle { width: 2.9rem; height: 2.9rem; padding: 0; color: var(--accent); }
+.menu-toggle .menu-close, .menu-toggle[aria-expanded="true"] .menu-bars { display: none; }
+.menu-toggle[aria-expanded="true"] .menu-close { display: inline; }
 .text-link { font-weight: 580; text-decoration-thickness: 1px; }
 .text-link:hover { text-decoration-thickness: 2px; }
 .masthead { position: relative; z-index: 2; border-bottom: 1px solid var(--line); background: var(--page); }
@@ -113,6 +116,7 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 
 @media (max-width: 66rem) {
   .masthead-inner { min-height: 4.1rem; flex-wrap: wrap; gap: .4rem 1rem; }
+  .masthead-inner .wordmark { min-height: 4.1rem; }
   .wordmark img { width: 2.35rem; height: 2.35rem; }
   #primary-nav { width: 100%; flex-flow: column; align-items: stretch; gap: 0; padding-bottom: 1rem; }
   #primary-nav a { padding: .7rem .2rem; }
@@ -160,11 +164,13 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .heading-aside { max-width: 55ch; }
 .heading-aside a, .reading-pair p + a, .split-layout :is(.reading-copy, .section-intro) + a { display: inline-block; margin-top: 1rem; }
 .reading-copy { margin-top: .95rem; max-width: 62ch; }
-.ink-section { background: var(--accent-hover); color: var(--on-dark); }
+.ink-section { background: var(--accent); color: var(--on-dark); }
 .ink-section .eyebrow, .ink-section p:not(.eyebrow) { color: var(--on-dark-muted); }
 .ink-section .eyebrow::before { background: var(--on-dark-muted); }
 .ink-section a { color: var(--on-dark); }
-.ink-section :focus-visible { outline-color: white; }
+.ink-section .primary { background: var(--page); color: var(--accent); }
+.ink-section .primary:hover { background: var(--panel); color: var(--accent-hover); }
+.ink-section :focus-visible { outline-color: var(--on-dark); }
 .vision-split { align-items: start; }
 .vision-split > div + div { border-left: 1px solid var(--control); padding-left: clamp(1.1rem, 2vw, 2.2rem); }
 .vision-split h3 { margin-bottom: .75rem; }
@@ -186,7 +192,7 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .ecosystem { margin-top: clamp(1.6rem,3.35vw,3.6rem); }
 .ecosystem details { border-block-start: 1px solid var(--control); }
 .ecosystem details:last-child { border-block-end: 1px solid var(--control); }
-.ecosystem summary { padding-block: 1rem; font-weight: 600; cursor: pointer; color: var(--accent-hover); }
+.ecosystem summary { padding-block: 1rem; font-weight: 600; cursor: pointer; color: var(--accent); }
 .ecosystem details p { max-width: 85ch; margin-bottom: .95rem; }
 .form-section { align-items: start; }
 .form-section .inquiry { background: var(--page); }
@@ -229,20 +235,13 @@ h3 { font-size: clamp(1.55rem, 2.25vw, 2.25rem); }
 .service-pair li::marker { color: var(--accent); }
 
 .direction-feature { display: grid; grid-template-columns: 1.32fr .9fr; gap: clamp(2rem, 5vw, 6rem); align-items: center; }
-#direction { background: var(--accent); }
 .direction-feature h2 { font-size: clamp(3.2rem, 5.8vw, 5.8rem); line-height: .99; }
 .direction-feature h2 span { display: block; }
 .direction-feature h3 { max-width: 23ch; }
 .direction-feature h3 + p { margin: 1rem 0 1.2rem; max-width: 48ch; }
 .chapter-hero .supplied-photo img { aspect-ratio: auto; }
-.technology-hero { background: var(--accent-hover); color: var(--on-dark); }
-.technology-hero :is(.eyebrow, .intro-copy) { color: var(--on-dark-muted); }
-.technology-hero .eyebrow::before { background: var(--on-dark-muted); }
-.technology-hero .primary { background: var(--page); color: var(--accent-hover); }
-.technology-hero .primary:hover { background: var(--panel); }
-.technology-hero :focus-visible { outline-color: var(--on-dark); }
 .heading-aside p + p { margin-top: .95rem; }
-.capability-ledger .detail-row h3 { color: var(--accent-hover); }
+.capability-ledger .detail-row h3 { color: var(--accent); }
 .capability-ledger .detail-row { grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr); }
 .ai-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.3rem, 3vw, 3rem); }
 .ai-services .detail-row { display: block; margin: 0; padding-block: 1.2rem 0; }

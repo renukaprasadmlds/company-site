@@ -30,7 +30,7 @@
   function setMenu(open) {
     header.classList.toggle("is-open", open);
     menu.setAttribute("aria-expanded", String(open));
-    menu.textContent = open ? "Close menu" : "Menu";
+    menu.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   }
   menu.addEventListener("click", function () {
     setMenu(menu.getAttribute("aria-expanded") !== "true");
